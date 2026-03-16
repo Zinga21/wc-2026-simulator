@@ -1,0 +1,23 @@
+Number,Position,Name,Age,Caps,Goals,Club
+1,GK,Utkir Yusupov,34,25,0,Navbahor Namangan
+12,GK,Hurshid Yuldashev,26,10,0,Pakhtakor
+22,GK,Abduvakhob Khusanov,23,5,0,Rubin Kazan
+2,DF,Shukhrat Mukhsinov,28,15,1,Nasaf
+3,DF,Husniddin Aliqulov,26,20,0,Navbahor Namangan
+4,DF,Farrukh Sayfiev,35,30,1,Pakhtakor
+5,DF,Anvarjon Kosimov,29,15,0,AGMK
+6,DF,Odiljon Hamrobekov,29,25,2,Navbahor Namangan
+13,DF,Timur Khakimov,24,10,0,AGMK
+15,DF,Azamat Ismoilov,27,15,0,Neftchi Fergana
+18,DF,Abdukodir Khusanov,21,10,0,Lens
+8,MF,Jaloliddin Masharipov,32,45,5,Al-Nassr
+10,MF,Eldor Shomurodov,31,80,35,Roma
+14,MF,Oston Urunov,26,20,2,Persepolis
+16,MF,Abdumalik Abdukholiqov,24,10,1,Pakhtakor
+19,MF,Otabek Shukurov,30,50,5,Fatih Karagümrük
+20,MF,Khamdamov,28,15,1,Navbahor Namangan
+7,FW,Igor Sergeev,32,65,20,Pakhtakor
+9,FW,Bobir Abdixolikov,27,20,5,AGMK
+11,FW,Akromjon Umarov,25,10,2,Nasaf
+17,FW,Jasurbek Yakhshiboev,27,15,3,Neftchi Fergana
+21,FW,Sardor Rashidov,35,70,15,Navbahor Namangan

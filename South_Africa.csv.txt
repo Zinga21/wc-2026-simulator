@@ -1,0 +1,34 @@
+Number,Position,Name,Age,Caps,Goals,Club
+1,GK,Ronwen Williams,34,60,0,Mamelodi Sundowns
+41,GK,Ricardo Goss,31,4,0,Siwelele
+42,GK,Sipho Chaine,29,3,0,Orlando Pirates
+43,GK,Renaldo Leaner,28,2,0,Sekhukhune United
+44,GK,Darren Johnson,29,0,0,AmaZulu
+2,DF,Aubrey Modiba,30,42,3,Mamelodi Sundowns
+3,DF,Khuliso Mudau,30,30,1,Mamelodi Sundowns
+5,DF,Nkosinathi Sibisi,30,19,0,Orlando Pirates
+6,DF,Mbekezeli Mbokazi,20,9,0,Chicago Fire FC
+31,DF,Ime Okon,22,5,1,Hannover 96
+32,DF,Samukele Kabini,22,4,0,Molde
+33,DF,Khulumani Ndamane,22,4,0,Mamelodi Sundowns
+34,DF,Deano van Rooyen,29,2,0,Orlando Pirates
+35,DF,Thabang Matuludi,27,1,0,Polokwane City
+36,DF,Tylon Smith,20,1,0,Queens Park Rangers
+37,DF,Vuyo Letlapa,22,0,0,Sekhukhune United
+38,DF,Olwethu Makhanya,21,0,0,Philadelphia Union
+4,MF,Teboho Mokoena,29,49,9,Mamelodi Sundowns
+7,MF,Sphephelo Sithole,27,25,1,Tondela
+8,FW,Bongokuhle Hlongwane,25,18,4,Minnesota United FC
+11,MF,Thalente Mbatha,26,12,3,Orlando Pirates
+19,MF,Luke Le Roux,26,9,0,Portsmouth
+20,MF,Jayden Adams,24,2,0,Mamelodi Sundowns
+21,MF,Ndamulelo Maphangule,26,1,0,Polokwane City
+22,MF,Mthetheleli Mthiyane,25,0,0,Stellenbosch
+9,FW,Themba Zwane,36,51,12,Mamelodi Sundowns
+10,FW,Thapelo Morena,32,33,3,Mamelodi Sundowns
+12,FW,Lyle Foster,25,24,10,Burnley
+14,FW,Evidence Makgopa,25,24,6,Orlando Pirates
+16,FW,Oswin Appollis,24,23,7,Orlando Pirates
+17,FW,Iqraam Rayners,30,13,4,Mamelodi Sundowns
+18,FW,Thapelo Maseko,22,8,1,AEL Limassol
+23,FW,Tshepang Moremi,25,7,1,Orlando Pirates

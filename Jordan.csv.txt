@@ -1,0 +1,24 @@
+Number,Position,Name,Age,Caps,Goals,Club
+1,GK,Yazeed Abu Laila,32,40,0,Al-Faisaly
+12,GK,Abdallah Al-Fakhouri,25,10,0,Al-Wehdat
+23,GK,Ahmad Al-Jaafari,28,5,0,Al-Hussein
+2,DF,Mohammad Al-Dmeiri,37,70,2,Al-Faisaly
+3,DF,Abdallah Nasib,31,20,0,Al-Hussein
+4,DF,Abdulrahman Al-Masalma,28,15,0,Al-Wehdat
+5,DF,Salem Al-Ajalin,34,30,1,Al-Hussein
+13,DF,Ehsan Haddad (captain),33,80,5,Al-Faisaly
+15,DF,Anas Bani Yaseen,36,50,2,Al-Hussein
+17,DF,Ali Olwan,25,25,5,Al-Hussein
+18,DF,Salem Al-Ajalin,34,30,1,Al-Hussein
+6,MF,Nour Al-Rawabdeh,27,30,2,Al-Wehdat
+8,MF,Mahmoud Al-Mardi,31,50,5,Al-Hussein
+10,MF,Musa Al-Taamari,28,60,15,Montpellier
+14,MF,Ahmad Al-Jaafari,28,5,0,Al-Hussein
+16,MF,Rajaei Ayed,29,15,0,Al-Faisaly
+19,MF,Saeed Al-Murjan,35,40,5,Al-Wehdat
+20,MF,Obaidah Al-Zoubi,24,10,1,Al-Hussein
+7,FW,Yousef Al-Naber,30,20,5,Al-Faisaly
+9,FW,Yousef Al-Rawashdeh,36,50,10,Al-Hussein
+11,FW,Mahmoud Al-Mardi,31,50,5,Al-Hussein
+21,FW,Ali Olwan,25,25,5,Al-Hussein
+22,FW,Ahmad Al-Jaafari,28,5,0,Al-Hussein

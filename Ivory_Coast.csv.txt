@@ -1,0 +1,27 @@
+Number,Position,Name,Age,Caps,Goals,Club
+1,GK,Yahia Fofana,26,33,0,Çaykur Rizespor
+16,GK,Mohamed Koné,24,0,0,Charleroi
+23,GK,Alban Lafont,27,3,0,Panathinaikos
+2,DF,Ousmane Diomande,22,12,1,Sporting CP
+3,DF,Ghislain Konan,30,51,0,Gil Vicente
+5,DF,Armel Zohouri,24,5,0,Iberia 1999
+7,DF,Odilon Kossounou,25,34,0,Atalanta
+12,DF,Willy Boly,35,22,1,Nottingham Forest
+13,DF,Christopher Opéri,28,11,0,İstanbul Başakşehir
+17,DF,Guéla Doué,23,17,2,Strasbourg
+20,DF,Emmanuel Agbadou,28,17,2,Beşiktaş
+21,DF,Evan Ndicka,26,27,0,Roma
+25,DF,Jean-Philippe Gbamin,30,23,0,Metz
+4,MF,Jean Michaël Seri,34,64,4,Maribor
+6,MF,Seko Fofana,30,30,7,Porto
+8,MF,Franck Kessié,29,101,15,Al-Ahli
+18,MF,Ibrahim Sangaré,28,56,12,Nottingham Forest
+19,MF,Christ Inao Oulaï,20,6,0,Trabzonspor
+9,FW,Vakoun Issouf Bayo,29,12,3,Udinese
+10,FW,Wilfried Zaha,33,36,5,Charlotte FC
+11,FW,Jean-Philippe Krasso,28,28,9,Paris FC
+14,FW,Oumar Diakité,22,28,6,Cercle Brugge
+15,FW,Amad Diallo,23,16,5,Manchester United
+22,FW,Evann Guessand,24,19,3,Crystal Palace
+24,FW,Bazoumana Touré,20,4,2,TSG Hoffenheim
+26,FW,Yan Diomande,19,9,3,RB Leipzig

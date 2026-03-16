@@ -1,0 +1,23 @@
+Number,Position,Name,Age,Caps,Goals,Club
+1,GK,Orlando Mosquera,26,15,0,Alajuelense
+12,GK,José Calderón,38,10,0,Plaza Amador
+22,GK,Luis Mejía,35,45,0,Unión
+2,DF,Michael Murillo,30,70,5,Al-Hilal
+3,DF,Harold Cummings,34,80,1,Plaza Amador
+4,DF,Fidel Escobar,31,40,2,Alajuelense
+5,DF,Amir Murillo,30,50,2,Alajuelense
+13,DF,Adalberto Carrasquilla,27,35,3,Houston Dynamo
+15,DF,Erick Davis,35,80,5,Plaza Amador
+16,DF,Aníbal Godoy,36,140,5,Nashville SC
+18,DF,José Luis Rodríguez,28,35,2,Sporting San Miguelito
+6,MF,Cristian Martínez,26,20,1,Plaza Amador
+8,MF,Adalberto Carrasquilla,27,35,3,Houston Dynamo
+10,MF,Edgar Bárcenas,32,80,5,Mazatlán
+14,MF,Abdiel Ayarza,31,30,5,Sporting San Miguelito
+20,MF,Aníbal Godoy,36,140,5,Nashville SC
+7,FW,José Fajardo,32,40,10,Caballero
+9,FW,Eduardo Guerrero,28,15,3,Universitario
+11,FW,Ismael Díaz,29,50,5,Universidad Católica
+17,FW,Cecilio Waterman,35,40,10,Universidad de Chile
+19,FW,Carlos Rodríguez,29,20,5,Sporting San Miguelito
+21,FW,Jair Rodríguez,26,15,2,Plaza Amador

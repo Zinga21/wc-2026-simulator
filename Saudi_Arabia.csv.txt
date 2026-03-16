@@ -1,0 +1,24 @@
+Number,Position,Name,Age,Caps,Goals,Club
+1,GK,Mohammed Al-Owais,34,60,0,Al-Hilal
+21,GK,Amin Bukhari,28,5,0,Al-Ittihad
+22,GK,Maher Al-Shammari,24,0,0,Al-Fayha
+2,DF,Ahmed Bamsaud,30,20,0,Al-Hilal
+3,DF,Abdullah Al-Khaibari,28,15,0,Al-Nassr
+4,DF,Ali Al-Bulaihi,35,30,0,Al-Hilal
+5,DF,Abdulelah Al-Amri,27,20,1,Al-Nassr
+6,DF,Salman Al-Faraj (captain),36,70,5,Al-Hilal
+12,DF,Saud Abdulhamid,26,35,3,Al-Hilal
+13,DF,Yasir Al-Shahrani,34,70,2,Al-Hilal
+17,DF,Hassan Tambakti,26,15,0,Al-Shabab
+7,MF,Salman Al-Moasher,35,40,3,Al-Taawoun
+8,MF,Abdulellah Al-Malki,30,35,0,Al-Hilal
+10,MF,Sami Al-Najei,27,25,2,Al-Nassr
+14,MF,Abdulrahman Al-Obaid,32,15,1,Al-Nassr
+15,MF,Al-Hasan Al-Yami,25,5,0,Al-Ahli
+16,MF,Nasser Al-Dawsari,27,20,1,Al-Hilal
+18,MF,Abdullah Al-Khaibari,28,15,0,Al-Nassr
+19,MF,Faisal Al-Ghamdi,24,5,0,Al-Ahli
+9,FW,Firas Al-Buraikan,26,40,10,Al-Ahli
+11,FW,Saleh Al-Shehri,32,30,5,Al-Hilal
+20,FW,Abdullah Al-Mayouf,28,5,1,Al-Hilal
+23,FW,Muhammad Al-Hammami,24,5,0,Al-Shabab

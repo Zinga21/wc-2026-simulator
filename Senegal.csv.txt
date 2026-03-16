@@ -1,0 +1,24 @@
+Number,Position,Name,Age,Caps,Goals,Club
+1,GK,Edouard Mendy,34,40,0,Al-Ahli
+16,GK,Seny Dieng,31,10,0,Queens Park Rangers
+23,GK,Mory Diaw,31,5,0,Clermont Foot
+2,DF,Abdoulaye Seck,33,15,1,Maccabi Tel Aviv
+3,DF,Kalidou Koulibaly (captain),35,85,5,Al-Hilal
+4,DF,Abdou Diallo,29,25,2,Al-Arabi
+5,DF,Moussa Niakhaté,30,15,1,Nottingham Forest
+12,DF,Louise Camara,22,5,0,Marseille
+13,DF,Ibrahima Mbengue,20,5,0,Marseille
+14,DF,Ismail Jakobs,25,15,0,Monaco
+6,MF,Idrissa Gueye,36,110,7,Everton
+8,MF,Pape Gueye,26,25,1,Olympique Marseille
+15,MF,Krepin Diatta,26,30,5,Monaco
+17,MF,Pape Matar Sarr,23,25,2,Tottenham Hotspur
+20,MF,Habib Diallo,30,25,5,Al-Hilal
+7,FW,Sadio Mané,34,105,40,Al-Nassr
+9,FW,Boulaye Dia,29,30,10,Salernitana
+10,FW,Moussa Diarra,25,5,0,Toulouse
+11,FW,Pathé Ciss,31,15,2,Rayo Vallecano
+18,FW,Ismaïla Sarr,27,50,10,Crystal Palace
+19,FW,Famara Diédhiou,32,25,5,Granada
+21,FW,Bamba Dieng,25,20,5,Angers
+22,FW,Iliman Ndiaye,26,15,5,Everton

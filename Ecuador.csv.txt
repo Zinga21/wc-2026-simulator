@@ -1,0 +1,28 @@
+Number,Position,Name,Age,Caps,Goals,Club
+1,GK,Hernán Galíndez,39,33,0,Huracán
+12,GK,Moisés Ramírez,25,6,0,Kifisia
+22,GK,Cristhian Loor,20,0,0,Botafogo
+,DF,Félix Torres,29,46,5,Internacional
+3,DF,Piero Hincapié,24,50,3,Arsenal
+4,DF,Joel Ordóñez,21,14,0,Club Brugge
+5,DF,Cristian Ramírez,31,22,1,Lokomotiv Moscow
+6,DF,Willian Pacho,24,32,2,Paris Saint-Germain
+17,DF,Ángelo Preciado,28,51,0,Atlético Mineiro
+26,DF,Leonardo Realpe,25,3,0,Famalicão
+,DF,Jhoanner Chávez,23,7,0,Sparta Prague
+8,MF,Jordy Alcívar,26,7,1,Independiente del Valle
+9,MF,John Yeboah,25,19,2,Venezia
+10,MF,Kendry Páez,18,23,2,River Plate
+13,MF,Denil Castillo,21,4,0,Midtjylland
+14,MF,Alan Minda,22,18,2,Atlético Mineiro
+15,MF,Pedro Vite,24,14,1,UNAM
+19,MF,Gonzalo Plata,25,47,8,Flamengo
+21,MF,Alan Franco,27,55,1,Atlético Mineiro
+23,MF,Moisés Caicedo,24,58,3,Chelsea
+24,MF,Yaimar Medina,21,4,0,Genk
+25,MF,Patrik Mercado,22,3,0,Independiente del Valle
+7,FW,Jeremy Arévalo,20,1,0,VfB Stuttgart
+11,FW,Kevin Rodríguez,26,29,2,Union Saint-Gilloise
+16,FW,Leonardo Campana,25,20,1,New England Revolution
+18,FW,John Mercado,23,6,0,Sparta Prague
+20,FW,Nilson Angulo,22,12,1,Sunderland

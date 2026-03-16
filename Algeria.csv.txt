@@ -1,0 +1,24 @@
+Number,Position,Name,Age,Caps,Goals,Club
+1,GK,Anthony Mandrea,29,10,0,Caen
+16,GK,Raïs M'Bolhi,40,70,0,CR Belouizdad
+23,GK,Moustapha Zeghba,35,5,0,Damac
+2,DF,Youcef Atal,30,35,2,Nice
+3,DF,Kevin Guitoun,24,5,0,Union Berlin
+4,DF,Mohamed Amine Tougai,25,15,0,Union Berlin
+5,DF,Aïssa Mandi,35,95,5,Villarreal
+6,DF,Houssem Aouar,26,15,2,Roma
+12,DF,Ramy Bensebaini,31,70,8,Borussia Dortmund
+13,DF,Abdelkader Bedrane,32,15,0,Damac
+15,DF,Rayen Hanned,22,5,0,Union Berlin
+17,DF,Amir Muric,24,5,0,Bayer Leverkusen
+8,MF,Sofiane Feghouli,37,80,20,Al-Nassr
+10,MF,Riyad Mahrez (captain),35,95,30,Al-Ahli
+14,MF,Ismaël Bennacer,29,25,5,Milan
+18,MF,Houssem Aouar,26,15,2,Roma
+19,MF,Adem Zorgane,26,15,2,Charleroi
+20,MF,Ahmed Touba,27,5,0,Brøndby
+7,FW,Mohamed Amoura,26,15,5,Wolfsburg
+9,FW,Baghdad Bounedjah,35,70,25,Al Sadd
+11,FW,Said Benrahma,30,25,5,Lyon
+21,FW,Islam Slimani,37,95,45,Leicester City
+22,FW,Youcef Belaïli,33,50,15,Marseille

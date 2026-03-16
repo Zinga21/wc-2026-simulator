@@ -1,0 +1,27 @@
+Number,Position,Name,Age,Caps,Goals,Club
+1,GK,Gregor Kobel,28,19,0,Borussia Dortmund
+12,GK,Yvon Mvogo,31,11,0,Lorient
+21,GK,Marvin Keller,23,0,0,Young Boys
+2,DF,Miro Muheim,27,6,0,Hamburger SV
+3,DF,Silvan Widmer,33,56,5,Mainz 05
+4,DF,Nico Elvedi,29,63,3,Borussia Mönchengladbach
+5,DF,Manuel Akanji,30,77,4,Inter Milan
+6,DF,Bećir Omeragić,24,7,0,Basel
+13,DF,Ricardo Rodriguez,33,135,9,Real Betis
+18,DF,Aurèle Amenda,22,4,0,Eintracht Frankfurt
+19,DF,Adrian Bajrami,23,1,0,Luzern
+23,DF,Isaac Schmidt,26,5,0,Werder Bremen
+,DF,Luca Jaquez,22,1,0,VfB Stuttgart
+8,MF,Simon Sohm,24,4,0,Bologna
+9,MF,Johan Manzambi,20,8,3,SC Freiburg
+10,MF,Granit Xhaka,33,143,16,Sunderland
+15,MF,Djibril Sow,29,49,0,Sevilla
+16,MF,Christian Fassnacht,32,21,4,Young Boys
+20,MF,Michel Aebischer,29,36,2,Pisa
+22,MF,Fabian Rieder,24,25,1,FC Augsburg
+,MF,Vincent Sierro,30,13,1,Al-Shabab
+7,FW,Breel Embolo,29,83,22,Rennes
+11,FW,Dan Ndoye,25,27,5,Nottingham Forest
+14,FW,Andi Zeqiri,26,18,1,Widzew Łódź
+17,FW,Rubén Vargas,27,58,11,Sevilla
+,FW,Cedric Itten,29,13,5,Fortuna Düsseldorf

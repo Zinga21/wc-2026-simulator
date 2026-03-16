@@ -1,0 +1,29 @@
+Number,Position,Name,Age,Caps,Goals,Club
+1,GK,Yassine Bounou,34,87,0,Al-Hilal
+12,GK,Munir Mohamedi,36,50,0,RS Berkane
+22,GK,El Mehdi Al Harrar,25,0,0,Raja Casablanca
+2,DF,Achraf Hakimi (captain),27,93,11,Paris Saint-Germain
+3,DF,Noussair Mazraoui,28,42,2,Manchester United
+5,DF,Nayef Aguerd,29,64,2,Marseille
+6,DF,Romain Saïss RET (vice-captain),35,86,3,Al-Sadd
+15,DF,Mohamed Chibi,33,10,1,Pyramids
+18,DF,Jawad El Yamiq,34,31,3,Zaragoza
+25,DF,Adam Masina,32,29,0,Unattached
+26,DF,Anass Salah-Eddine,24,6,0,PSV
+27,DF,Abdelhamid Aït Boudlal,19,1,0,Rennes
+28,DF,Youssef Belammari,27,8,0,Al Ahly
+4,MF,Sofyan Amrabat,29,73,0,Betis
+8,MF,Azzedine Ounahi,25,46,9,Girona
+11,MF,Ismael Saibari,25,26,7,PSV
+14,MF,Oussama Targhalline,23,11,0,Feyenoord
+23,MF,Bilal El Khannouss,21,31,2,VfB Stuttgart
+24,MF,Neil El Aynaoui,24,13,1,Roma
+7,FW,Hamza Igamane,23,10,2,Lille
+9,FW,Soufiane Rahimi,29,23,5,Al Ain
+10,FW,Brahim Díaz,26,22,13,Real Madrid
+13,FW,Eliesse Ben Seghir,21,20,3,Bayer Leverkusen
+16,FW,Ilias Akhomach,21,14,0,Rayo Vallecano
+17,FW,Abde Ezzalzouli,24,33,2,Betis
+19,FW,Youssef En-Nesyri,28,92,25,Al-Ittihad
+20,FW,Ayoub El Kaabi,32,54,20,Olympiacos
+21,FW,Chemsdine Talbi,20,3,0,Sunderland

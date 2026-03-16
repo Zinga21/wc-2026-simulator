@@ -1,0 +1,23 @@
+Number,Position,Name,Age,Caps,Goals,Club
+1,GK,Jordan Pickford,33,70,0,Everton
+13,GK,Aaron Ramsdale,29,10,0,Arsenal
+22,GK,Dean Henderson,30,5,0,Crystal Palace
+2,DF,Kyle Walker,37,85,5,Manchester City
+3,DF,Luke Shaw,31,35,3,Manchester United
+4,DF,John Stones,32,75,5,Manchester City
+5,DF,Harry Maguire,34,65,7,Manchester United
+6,DF,Levi Colwill,23,10,1,Chelsea
+12,DF,Reece James,27,25,3,Chelsea
+15,DF,Ben White,29,15,0,Arsenal
+18,DF,Jarell Quansah,23,5,0,Liverpool
+8,MF,Declan Rice,28,55,5,Arsenal
+10,MF,Jude Bellingham,23,35,5,Real Madrid
+14,MF,Conor Gallagher,26,20,2,Chelsea
+16,MF,Kobbie Mainoo,21,10,1,Manchester United
+19,MF,Cole Palmer,24,15,5,Chelsea
+7,FW,Bukayo Saka,25,35,10,Arsenal
+9,FW,Harry Kane (captain),34,95,65,Bayern Munich
+11,FW,Phil Foden,26,35,10,Manchester City
+17,FW,Marcus Rashford,29,60,20,Manchester United
+20,FW,Jarrod Bowen,29,15,3,West Ham United
+21,FW,Ollie Watkins,30,15,5,Aston Villa

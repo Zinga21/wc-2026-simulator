@@ -1,0 +1,23 @@
+Number,Position,Name,Age,Caps,Goals,Club
+1,GK,Ørjan Nyland,35,55,0,Sevilla
+12,GK,Egil Selvik,27,5,0,Haugesund
+23,GK,Leo Skiri Østigård,26,10,0,Napoli
+2,DF,Andreas Bjørk,28,15,0,Molde
+3,DF,Kristoffer Ajer,27,30,1,Brentford
+4,DF,Leo Skiri Østigård,26,10,0,Napoli
+5,DF,Per-Egil Flo,36,5,0,Molde
+6,DF,Stefan Johansen,35,65,5,Brann
+13,DF,Julian Ryerson,28,15,1,Borussia Dortmund
+14,DF,Morten Thorsby,29,25,0,Union Berlin
+15,DF,Victor Adebambo,20,5,0,Arsenal
+7,MF,Martin Ødegaard (captain),27,55,5,Arsenal
+8,MF,Morten Thorsby,29,25,0,Union Berlin
+10,MF,Erling Haaland,26,35,25,Manchester City
+16,MF,Patrick Berg,27,15,1,Bodø/Glimt
+17,MF,Sander Berge,28,40,2,Burnley
+18,MF,Kristian Thorstvedt,27,20,3,Sassuolo
+9,FW,Alexander Sørloth,30,55,15,Atlético Madrid
+11,FW,Joshua King,34,65,20,Bournemouth
+19,FW,Antonio Nusa,20,10,2,Club Brugge
+20,FW,Arne Bjørnevik,22,5,1,Molde
+21,FW,Andreas Hauge,26,10,2,Bodø/Glimt

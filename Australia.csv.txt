@@ -1,0 +1,23 @@
+Number,Position,Name,Age,Caps,Goals,Club
+1,GK,Mathew Ryan (captain),34,95,0,AS Roma
+12,GK,Andrew Redmayne,37,5,0,Sydney FC
+18,GK,Joe Gauci,25,5,0,Adelaide United
+2,DF,Miloš Degenek,32,45,2,Red Star Belgrade
+3,DF,Aziz Behich,35,70,2,Melbourne City
+4,DF,Kye Rowles,28,25,1,Heart of Midlothian
+5,DF,Harry Souttar,28,35,10,Sheffield United
+16,DF,Nathaniel Atkinson,27,15,0,Heart of Midlothian
+19,DF,Joel King,25,10,0,Odense Boldklub
+20,DF,Fran Karačić,29,15,1,Torpedo Kutaisi
+21,DF,Calvin Ramsay,22,5,0,Liverpool
+8,MF,Aiden O'Neill,27,25,0,Standard Liège
+13,MF,Aaron Mooy,36,60,10,Western Sydney Wanderers
+14,MF,James Jeggo,33,15,0,Melbourne City
+22,MF,Jackson Irvine,32,30,5,St. Pauli
+23,MF,Craig Goodwin,34,25,5,Adelaide United
+7,FW,Matthew Leckie,34,75,15,Melbourne City
+9,FW,Jamie Maclaren,33,35,10,Melbourne City
+10,FW,Tom Rogic,33,45,10,West Bromwich Albion
+11,FW,Marco Tilio,24,15,2,Melbourne City
+15,FW,Mitchell Duke,35,25,5,Macarthur FC
+17,FW,Kusini Yengi,26,10,5,Western Sydney Wanderers

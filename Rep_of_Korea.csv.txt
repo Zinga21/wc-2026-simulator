@@ -1,0 +1,28 @@
+Number,Position,Name,Age,Caps,Goals,Club
+1,GK,Kim Seung-gyu,35,84,0,FC Tokyo
+40,GK,Jo Hyeon-woo,34,46,0,Ulsan HD
+41,GK,Song Bum-keun,28,2,0,Jeonbuk Hyundai Motors
+2,DF,Kim Min-jae,29,75,4,Bayern Munich
+3,DF,Kim Moon-hwan,30,33,0,Daejeon Hana Citizen
+5,DF,Seol Young-woo,27,30,0,Red Star Belgrade
+6,DF,Cho Yu-min,29,17,0,Sharjah
+21,DF,Lee Tae-seok,23,13,1,Austria Wien
+22,DF,Kim Ju-sung,25,7,1,Sanfrecce Hiroshima
+23,DF,Jens Castrop,22,5,0,Borussia Mönchengladbach
+24,DF,Kim Tae-hyeon,25,5,0,Kashima Antlers
+25,DF,Lee Han-beom,23,4,0,Midtjylland
+4,MF,Lee Jae-sung,33,102,15,Mainz 05
+7,MF,Hwang Hee-chan,30,75,16,Wolverhampton Wanderers
+8,MF,Hwang In-beom,29,71,6,Feyenoord
+11,MF,Lee Kang-in,25,44,11,Paris Saint-Germain
+31,MF,Paik Seung-ho,28,23,3,Birmingham City
+32,MF,Kim Jin-gyu,29,18,3,Jeonbuk Hyundai Motors
+33,MF,Hong Hyun-seok,26,14,0,Gent
+34,MF,Bae Jun-ho,22,11,2,Stoke City
+35,MF,Park Jin-seob,30,11,1,Zhejiang FC
+36,MF,Eom Ji-sung,23,6,2,Swansea City
+37,MF,Yang Hyun-jun,23,6,0,Celtic
+38,MF,Kwon Hyeok-kyu,25,1,0,Karlsruher SC
+9,FW,Son Heung-min (captain),33,140,54,Los Angeles FC
+10,FW,Cho Gue-sung,28,41,10,Midtjylland
+39,FW,Oh Hyeon-gyu,24,24,6,Beşiktaş

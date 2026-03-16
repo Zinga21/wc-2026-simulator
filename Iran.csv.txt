@@ -1,0 +1,27 @@
+Number,Position,Name,Age,Caps,Goals,Club
+1,GK,Alireza Beiranvand,33,83,0,Tractor
+12,GK,Payam Niazmand,30,14,0,Persepolis
+22,GK,Hossein Hosseini,33,12,0,Sepahan
+30,GK,Mohammad Reza Akhbari,33,1,0,Sepahan
+3,DF,Ali Nemati,30,14,0,Foolad
+2,DF,Saleh Hardani,27,16,1,Esteghlal
+4,DF,Shojae Khalilzadeh,36,54,2,Tractor
+5,DF,Milad Mohammadi,32,73,1,Persepolis
+13,DF,Hossein Kanaanizadegan,31,62,6,Persepolis
+19,DF,Majid Hosseini,29,30,0,Kayserispor
+23,DF,Aria Yousefi,23,11,0,Sepahan
+26,DF,Danial Esmaeilifar,32,5,0,Tractor
+6,MF,Saeid Ezatolahi,29,81,1,Shabab Al Ahli
+14,MF,Saman Ghoddos,32,65,3,Ittihad Kalba
+16,MF,Mohammad Ghorbani,24,13,0,Al Wahda
+17,MF,Mehdi Hashemnejad,24,7,0,Tractor
+18,MF,Mehdi Tikdari,29,1,0,Gol Gohar
+21,MF,Omid Noorafkan,28,37,1,Sepahan
+25,MF,Alireza Koushki,26,2,0,Esteghlal
+27,MF,Hadi Habibinejad,30,0,0,Chadormalou
+28,MF,Mohammad Mehdi Mohebi,26,4,2,Ittihad Kalba
+9,FW,Mehdi Taremi,33,101,56,Olympiacos
+10,FW,Amirhossein Hosseinzadeh,25,14,5,Tractor
+11,FW,Ali Alipour,30,11,1,Persepolis
+24,FW,Mohammad Omri,26,0,0,Persepolis
+31,FW,Mehdi Ghayedi,27,27,9,Al-Nasr

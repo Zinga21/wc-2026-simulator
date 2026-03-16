@@ -1,0 +1,21 @@
+Number,Position,Name,Age,Caps,Goals,Club
+16,GK,James Pantemis,29,0,0,Portland Timbers
+18,GK,Luka Gavran,25,0,0,Toronto FC
+2,DF,Jahkeele Marshall-Rutty,21,0,0,New York Red Bulls
+3,DF,Zorhan Bassong,26,7,0,Sporting Kansas City
+4,DF,Kamal Miller,28,50,0,Portland Timbers
+5,DF,Joel Waterman,30,15,0,Chicago Fire
+8,DF,Ralph Priso,23,0,0,Vancouver Whitecaps
+12,DF,Matteo de Brienne,23,0,0,GAIS
+15,DF,Noah Abatneh,21,0,0,Atlético Ottawa
+22,DF,Richie Laryea,31,71,1,Toronto FC
+6,MF,Mathieu Choinière,27,21,0,Los Angeles FC
+7,MF,Jayden Nelson,23,12,2,Austin FC
+14,MF,Jeevan Badwal,20,0,0,Vancouver Whitecaps
+17,MF,Shola Jimoh,17,0,0,Inter Toronto
+20,MF,Malik Henry,23,0,0,Toronto FC
+21,MF,Jonathan Osorio,33,87,9,Toronto FC
+9,FW,Jacen Russell-Rowe,23,7,0,Toulouse
+11,FW,Rayan Elloumi,18,0,0,Vancouver Whitecaps
+13,FW,Tiago Coimbra,22,0,0,IFK Göteborg
+23,FW,Marius Aiyenero,17,0,0,Los Angeles FC 2

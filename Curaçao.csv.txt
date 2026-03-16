@@ -1,0 +1,27 @@
+Number,Position,Name,Age,Caps,Goals,Club
+1,GK,Eloy Room,38,68,0,Miami FC
+22,GK,Tyrick Bodak,24,4,0,Telstar
+23,GK,Trevor Doornbusch,27,6,0,VVV-Venlo
+2,DF,Shurandy Sambo,25,6,0,Sparta Rotterdam
+3,DF,Juriën Gaari,33,56,1,Abha
+4,DF,Roshon van Eijma,28,25,1,RKC Waalwijk
+5,DF,Sherel Floranus,28,24,0,PEC Zwolle
+13,DF,Deveron Fonville,23,0,0,NEC
+18,DF,Armando Obispo,28,4,0,PSV
+20,DF,Joshua Brenet,32,15,1,Kayserispor
+30,DF,Riechedly Bazoer,30,2,0,Konyaspor
+6,MF,Godfried Roemeratoe,27,24,1,RKC Waalwijk
+7,MF,Juninho Bacuna,29,46,13,Gaziantep
+8,MF,Livano Comenencia,22,16,1,Zürich
+10,MF,Leandro Bacuna,35,68,16,Iğdır
+15,MF,Ar'jany Martha,22,7,1,Rotherham United
+17,MF,Tyrese Noslin,24,3,1,Telstar
+21,MF,Kevin Felida,27,17,1,Den Bosch
+31,MF,Tahith Chong,27,2,2,Sheffield United
+9,FW,Jürgen Locadia,32,12,1,Miami FC
+11,FW,Jeremy Antonisse,24,23,3,Kifisia
+12,FW,Sontje Hansen,24,3,1,Middlesbrough
+14,FW,Kenji Gorré,32,36,6,Maccabi Haifa
+16,FW,Jearl Margaritha,26,19,5,Beveren
+32,FW,Gervane Kastaneer,30,25,9,Terengganu
+33,FW,Brandley Kuwas,34,32,2,Volendam

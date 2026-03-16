@@ -1,0 +1,23 @@
+Number,Position,Name,Age,Caps,Goals,Club
+1,GK,Emiliano Martínez,34,45,0,Aston Villa
+12,GK,Franco Armani,39,20,0,River Plate
+23,GK,Gerónimo Rulli,34,5,0,Villarreal
+2,DF,Juan Foyth,28,20,0,Villarreal
+3,DF,Nicolás Otamendi,39,120,5,Benfica
+4,DF,Cristian Romero,28,35,3,Tottenham Hotspur
+6,DF,Marcos Acuña,35,60,0,Sevilla
+8,DF,Exequiel Palacios,28,30,2,Bayer Leverkusen
+13,DF,Lisandro Martínez,28,25,3,Manchester United
+19,DF,Nahuel Molina,28,35,2,Atlético Madrid
+5,MF,Leandro Paredes,32,70,5,Roma
+7,MF,Rodrigo De Paul,32,70,5,Atlético Madrid
+14,MF,Enzo Fernández,26,30,5,Chelsea
+16,MF,Giovani Lo Celso,30,50,5,Tottenham Hotspur
+20,MF,Alexis Mac Allister,27,30,8,Liverpool
+10,MF,Lionel Messi (captain),39,185,109,Inter Miami
+9,FW,Julian Álvarez,27,30,15,Manchester City
+11,FW,Ángel Di María,39,140,30,Benfica
+15,FW,Lautaro Martínez,29,65,30,Inter Milan
+17,FW,Nicolás González,27,30,5,Fiorentina
+21,FW,Paulo Dybala,33,45,10,Roma
+22,FW,Facundo Buonanotte,22,15,2,Brighton

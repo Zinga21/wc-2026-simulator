@@ -1,0 +1,23 @@
+Number,Position,Name,Age,Caps,Goals,Club
+1,GK,Richard Ofori,32,25,0,Orlando Pirates
+12,GK,Lawrence Ati-Zigi,29,20,0,St. Gallen
+16,GK,Jojo Wollacott,29,15,0,Charlton Athletic
+2,DF,Tariq Lamptey,26,20,3,Brighton & Hove Albion
+3,DF,Daniel Amartey,30,55,1,Besiktas
+4,DF,Alexander Djiku,31,40,2,Fenerbahçe
+5,DF,Joseph Aidoo,30,25,0,Celta Vigo
+13,DF,Alidu Seidu,26,15,0,Clermont Foot
+15,DF,Jerome Opoku,27,10,0,Alanyaspor
+18,DF,Gideon Mensah,28,20,1,Auxerre
+6,MF,Thomas Partey,33,85,15,Arsenal
+8,MF,Mohammed Kudus,25,35,10,West Ham United
+10,MF,André Ayew (captain),37,115,25,Le Havre
+14,MF,Iddrisu Baba,30,20,0,Almería
+19,MF,Mubarik Wakaso,36,75,5,Shandong Taishan
+20,MF,Kamal Sowah,26,15,2,Club Brugge
+7,FW,Ernest Nuamah,21,15,5,Olympique Lyonnais
+9,FW,Jordan Ayew,35,95,20,Crystal Palace
+11,FW,Kamaldeen Sulemana,24,20,5,Southampton
+17,FW,Antoine Semenyo,26,15,5,Bournemouth
+21,FW,Osman Bukari,27,25,5,Red Star Belgrade
+22,FW,Iñaki Williams,33,15,5,Athletic Bilbao

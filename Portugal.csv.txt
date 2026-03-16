@@ -1,0 +1,23 @@
+Number,Position,Name,Age,Caps,Goals,Club
+1,GK,Diogo Costa,27,35,0,Porto
+12,GK,José Sá,33,5,0,Wolverhampton Wanderers
+22,GK,Rui Patrício,39,115,0,Roma
+2,DF,Diogo Dalot,27,25,2,Manchester United
+3,DF,Pepe,44,150,8,Porto
+4,DF,Rúben Dias,30,65,3,Manchester City
+5,DF,João Cancelo,32,50,5,Barcelona
+6,DF,António Silva,22,15,1,Benfica
+13,DF,Nuno Mendes,24,35,1,Paris Saint-Germain
+14,DF,Diogo Dalot,27,25,2,Manchester United
+8,MF,Bruno Fernandes (captain),32,75,25,Manchester United
+10,MF,Bernardo Silva,32,95,15,Manchester City
+15,MF,João Palhinha,31,35,2,Fulham
+16,MF,Vitinha,26,25,3,Paris Saint-Germain
+18,MF,Rúben Neves,30,50,5,Al-Hilal
+7,FW,Cristiano Ronaldo,42,215,130,Al-Nassr
+9,FW,Gonçalo Ramos,25,15,5,Paris Saint-Germain
+11,FW,Diogo Jota,29,40,15,Liverpool
+17,FW,Rafael Leão,28,30,5,Milan
+19,FW,João Félix,27,35,10,Chelsea
+20,FW,Francisco Conceição,22,10,2,Porto
+21,FW,Matheus Nunes,28,15,1,Manchester City

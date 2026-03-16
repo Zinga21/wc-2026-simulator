@@ -1,0 +1,25 @@
+Number,Position,Name,Age,Caps,Goals,Club
+1,GK,Craig Gordon,43,83,0,Heart of Midlothian
+12,GK,Liam Kelly,30,1,0,Rangers
+21,GK,Scott Bain,34,3,0,Falkirk
+2,DF,Aaron Hickey,23,19,0,Brentford
+3,DF,Andy Robertson (captain),32,90,4,Liverpool
+5,DF,Grant Hanley,34,66,2,Hibernian
+6,DF,Kieran Tierney,28,53,2,Celtic
+13,DF,Jack Hendry,30,36,3,Al-Ettifaq
+15,DF,John Souttar,29,21,2,Rangers
+16,DF,Scott McKenna,29,47,1,Dinamo Zagreb
+22,DF,Anthony Ralston,27,24,1,Celtic
+,DF,Josh Doig,23,1,0,Sassuolo
+4,MF,Scott McTominay,29,67,14,Napoli
+7,MF,John McGinn,31,83,20,Aston Villa
+8,MF,Andy Irving,25,1,0,Sparta Prague
+11,MF,Ryan Christie,31,64,9,Bournemouth
+14,MF,Connor Barron,23,1,0,Rangers
+17,MF,Ben Gannon-Doak,20,12,1,Bournemouth
+19,MF,Lewis Ferguson,26,21,1,Bologna
+23,MF,Kenny McLean,34,54,3,Norwich City
+9,FW,Lyndon Dykes,30,48,10,Charlton Athletic
+10,FW,Ché Adams,29,45,11,Torino
+18,FW,George Hirst,27,6,1,Ipswich Town
+20,FW,Lawrence Shankland,30,18,4,Heart of Midlothian

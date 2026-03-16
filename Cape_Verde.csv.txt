@@ -1,0 +1,24 @@
+Number,Position,Name,Age,Caps,Goals,Club
+1,GK,Vozinha,39,60,0,FC Arouca
+12,GK,Marito,24,5,0,FC Arouca
+23,GK,João Paulo,30,10,0,Unattached
+2,DF,Stopira,37,40,1,Moreirense
+3,DF,Logan Costa,24,15,1,Toulouse
+4,DF,Dylan Tavares,28,25,0,Young Boys
+5,DF,Roberto Lopes,32,50,1,Shamrock Rovers
+13,DF,João Correia,27,10,0,Paços de Ferreira
+15,DF,Steven Fortes,32,20,0,Estoril
+16,DF,Jamiro Monteiro,31,35,5,Philadelphia Union
+17,DF,Derick Abreu,27,10,0,Moreirense
+6,MF,Patrick Andrade,31,20,2,Partizan
+8,MF,João Paulo,32,30,1,Portimonense
+10,MF,Ryan Mendes (captain),35,60,10,Al-Nasr
+14,MF,Helton Varela,26,5,0,Boavista
+18,MF,Keven Ramos,23,5,0,Estrela da Amadora
+19,MF,Alex Semedo,28,15,1,Moreirense
+7,FW,José Semedo,27,20,5,Moreirense
+9,FW,Vagner Dias,27,25,3,Portimonense
+11,FW,Clé,30,30,8,Estoril
+20,FW,Admar,25,5,0,Boavista
+21,FW,Shaq Moore,29,10,1,Nashville SC
+22,FW,Edson Duarte,26,5,0,Unattached

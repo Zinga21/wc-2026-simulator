@@ -1,0 +1,24 @@
+Number,Position,Name,Age,Caps,Goals,Club
+1,GK,Bart Verbruggen,24,20,0,Brighton & Hove Albion
+13,GK,Nick Olij,28,0,0,Sparta Rotterdam
+23,GK,Justin Bijlow,28,8,0,Feyenoord
+2,DF,Jurriën Timber,25,25,1,Arsenal
+3,DF,Mathijs de Ligt,27,52,3,Manchester United
+4,DF,Virgil van Dijk (captain),35,73,9,Liverpool
+5,DF,Nathan Aké,31,52,5,Manchester City
+6,DF,Stefan de Vrij,34,66,4,Inter Milan
+12,DF,Micky van de Ven,25,12,0,Tottenham Hotspur
+15,DF,Ian Maatsen,25,4,0,Aston Villa
+22,DF,Denzel Dumfries,30,58,8,Inter Milan
+8,MF,Teun Koopmeiners,28,25,3,Atalanta
+10,MF,Frenkie de Jong,30,63,4,Barcelona
+14,MF,Tijjani Reijnders,28,20,3,Milan
+16,MF,Joey Veerman,27,15,2,PSV
+17,MF,Martijn de Roon,35,66,0,Atalanta
+20,MF,Xavi Simons,23,25,6,Leipzig
+21,MF,Ryan Gravenberch,24,15,1,Liverpool
+7,FW,Steven Bergwijn,29,38,11,Ajax
+9,FW,Brian Brobbey,24,12,5,Ajax
+11,FW,Cody Gakpo,27,35,12,Liverpool
+18,FW,Joshua Zirkzee,25,15,3,Manchester United
+19,FW,Justin Kluivert,27,12,1,Bournemouth

@@ -1,0 +1,25 @@
+Number,Position,Name,Age,Caps,Goals,Club
+1,GK,Oliver Baumann,35,10,0,TSG Hoffenheim
+12,GK,Alexander Nübel,29,2,0,VfB Stuttgart
+21,GK,Finn Dahmen,27,0,0,FC Augsburg
+22,GK,Noah Atubolu,23,0,0,SC Freiburg
+2,DF,Malick Thiaw,24,5,0,Newcastle United
+3,DF,Waldemar Anton,29,12,0,Borussia Dortmund
+4,DF,Jonathan Tah,30,43,0,Bayern Munich
+15,DF,Nico Schlotterbeck,26,23,0,Borussia Dortmund
+18,DF,Nathaniel Brown,22,2,0,Eintracht Frankfurt
+22,DF,David Raum,27,34,1,RB Leipzig
+23,DF,Ridle Baku,27,8,2,RB Leipzig
+5,MF,Aleksandar Pavlović,21,9,1,Bayern Munich
+6,MF,Joshua Kimmich,31,106,10,Bayern Munich
+7,MF,Jamie Leweling,25,4,1,VfB Stuttgart
+8,MF,Leon Goretzka,31,67,15,Bayern Munich
+9,MF,Assan Ouédraogo,19,1,1,RB Leipzig
+13,MF,Felix Nmecha,25,6,1,Borussia Dortmund
+14,MF,Karim Adeyemi,24,11,1,Borussia Dortmund
+16,MF,Kevin Schade,24,5,0,Brentford
+17,MF,Florian Wirtz,22,37,8,Liverpool
+19,MF,Leroy Sané,30,72,16,Galatasaray
+20,MF,Serge Gnabry,30,57,25,Bayern Munich
+10,MF,Jonathan Burkardt,25,5,0,Eintracht Frankfurt
+11,MF,Nick Woltemade,24,8,4,Newcastle United

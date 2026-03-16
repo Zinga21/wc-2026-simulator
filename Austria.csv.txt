@@ -1,0 +1,23 @@
+Number,Position,Name,Age,Caps,Goals,Club
+1,GK,Heinz Lindner,35,30,0,Grasshopper
+12,GK,Alexander Schlager,29,15,0,LASK
+13,GK,Niklas Hedl,25,5,0,Rapid Wien
+2,DF,Stefan Posch,29,35,2,Bologna
+3,DF,Aleksandar Dragović,35,110,5,Red Star Belgrade
+4,DF,Kevin Danso,27,15,0,Lens
+5,DF,Philipp Lienhart,29,20,1,SC Freiburg
+8,DF,Maximilian Wöber,28,25,0,Leeds United
+15,DF,Philipp Mwene,32,20,0,Mainz 05
+16,DF,David Alaba (captain),34,105,15,Real Madrid
+6,MF,Marcel Sabitzer,32,85,15,Borussia Dortmund
+7,MF,Marko Arnautović,38,115,45,Inter Miami
+9,MF,Christoph Baumgartner,27,35,10,Leipzig
+10,MF,Conor Laimer,29,30,2,Leipzig
+14,MF,Dejan Ljubičić,28,15,1,1. FC Köln
+17,MF,Florian Kainz,34,25,2,1. FC Köln
+18,MF,Alexander Prass,25,10,1,Sturm Graz
+19,MF,Xaver Schlager,28,45,5,RB Leipzig
+11,FW,Michael Gregoritsch,31,55,15,SC Freiburg
+20,FW,Patrick Wimmer,25,15,2,Wolfsburg
+21,FW,Manprit Sarkaria,28,5,1,Sturm Graz
+22,FW,Maximilian Entrup,28,5,2,Hartberg

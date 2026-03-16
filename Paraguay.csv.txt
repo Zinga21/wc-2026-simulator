@@ -1,0 +1,23 @@
+Number,Position,Name,Age,Caps,Goals,Club
+1,GK,Carlos Coronel,29,5,0,New York Red Bulls
+12,GK,Gustavo Gómez,34,80,4,Palmeiras
+22,GK,Alfredo Aguilar,39,5,0,Olimpia
+2,DF,Iván Piris,36,75,1,Cerro Porteño
+3,DF,Gustavo Gómez (captain),34,80,4,Palmeiras
+4,DF,Junior Alonso,33,50,3,Olimpia
+5,DF,Robert Rojas,29,25,1,River Plate
+6,DF,Matías Espinoza,29,20,1,Libertad
+13,DF,Blas Riveros,28,30,2,Brøndby
+15,DF,Jesús Medina,29,20,0,Columbus Crew
+17,DF,Bruno Valdez,33,40,2,Boca Juniors
+8,MF,Matías Rojas,29,35,7,Corinthians
+10,MF,Óscar Romero,33,65,10,Club Libertad
+14,MF,Andrés Cubas,30,25,0,Cincinnati FC
+16,MF,Ángel Romero,33,45,10,Club Libertad
+18,MF,Alejandro Romero Gamarra,30,15,1,Al-Ahli
+20,MF,Richard Sánchez,28,18,0,Olimpia
+7,FW,Derlis González,32,50,12,Olimpia
+9,FW,Antonio Sanabria,30,35,7,Torino
+11,FW,Miguel Almirón,32,55,10,Newcastle United
+19,FW,Julio Enciso,22,20,5,Brighton & Hove Albion
+21,FW,Adam Bareiro,28,25,5,River Plate

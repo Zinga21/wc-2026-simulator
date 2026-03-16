@@ -1,0 +1,24 @@
+Number,Position,Name,Age,Caps,Goals,Club
+1,GK,Senne Lammens,23,1,0,Manchester United
+12,GK,Mike Penders,20,0,0,Strasbourg
+13,GK,Matz Sels,34,12,0,Nottingham Forest
+2,DF,Joaquin Seys,20,2,0,Club Brugge
+3,DF,Arthur Theate,25,31,1,Eintracht Frankfurt
+4,DF,Brandon Mechele,33,6,1,Club Brugge
+5,DF,Maxim De Cuyper,25,15,4,Brighton & Hove Albion
+15,DF,Thomas Meunier,34,76,10,Lille
+16,DF,Koni De Winter,23,5,0,Milan
+21,DF,Timothy Castagne,30,60,2,Fulham
+6,MF,Axel Witsel,37,134,12,Girona
+7,MF,Diego Moreira,21,2,0,Strasbourg
+8,MF,Youri Tielemans,28,81,12,Aston Villa
+18,MF,Charles Vanhoutte,27,1,0,Nice
+20,MF,Hans Vanaken,33,32,7,Club Brugge
+23,MF,Nicolas Raskin,25,9,1,Rangers
+9,FW,Loïs Openda,26,31,3,Juventus
+10,FW,Leandro Trossard,31,50,11,Arsenal
+11,FW,Jérémy Doku,23,39,7,Manchester City
+14,FW,Dodi Lukébakio,28,27,2,Benfica
+17,FW,Charles De Ketelaere,25,26,4,Atalanta
+19,FW,Romeo Vermant,22,1,0,Club Brugge
+22,FW,Alexis Saelemaekers,26,21,2,Milan

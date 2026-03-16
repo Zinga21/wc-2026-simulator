@@ -1,0 +1,22 @@
+Number,Position,Name,Age,Caps,Goals,Club
+1,GK,Luis Malagón,29,19,0,América
+31,GK,Raúl Rangel,26,9,0,Guadalajara
+32,Carlos Acevedo,29,6,0,Santos Laguna
+2,DF,Jesús Gallardo,31,116,3,Toluca
+3,DF,Israel Reyes,25,29,2,América
+5,DF,Víctor Guzmán,24,6,0,Monterrey
+6,DF,Richard Ledezma,25,2,1,Guadalajara
+21,DF,Denzell García,22,2,0,Juárez
+22,DF,Everardo López,20,2,0,Toluca
+23,DF,Diego Campillo,24,1,0,Guadalajara
+24,DF,Jesús Garza,25,1,0,UANL
+4,MF,Carlos Rodríguez,29,66,0,Cruz Azul
+7,MF,Roberto Alvarado,27,63,5,Guadalajara
+8,MF,Érick Sánchez,26,36,3,América
+10,MF,Érik Lira,25,20,0,Cruz Azul
+26,MF,Marcel Ruiz,25,17,0,Toluca
+27,MF,Efraín Álvarez,23,7,1,Guadalajara
+28,MF,Alexis Gutiérrez,25,5,0,América
+29,MF,Brian Gutiérrez,22,3,1,Guadalajara
+9,FW,Guillermo Martínez,30,9,2,UNAM
+11,FW,Armando González,22,4,1,Guadalajara

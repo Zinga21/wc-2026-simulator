@@ -1,0 +1,24 @@
+Number,Position,Name,Age,Caps,Goals,Club
+1,GK,Shehab Ellethy,25,1,0,Al-Shahaniya
+21,GK,Mahmud Abunada,26,3,0,Al-Arabi
+22,GK,Meshaal Barsham,28,52,0,Al-Sadd
+2,DF,Issa Laye,28,2,0,Al-Arabi
+3,DF,Lucas Mendes,35,24,1,Al-Wakrah
+5,DF,Tarek Salman,28,90,0,Al-Sadd
+13,DF,Ayoub Al-Oui,21,4,0,Al-Gharafa
+14,DF,Homam Ahmed,26,66,3,Cultural Leonesa
+15,DF,Yousef Aymen,26,9,1,Al-Duhail
+16,DF,Al-Hashmi Al-Hussain,22,6,0,Al-Arabi
+18,DF,Sultan Al-Brake,29,16,0,Al-Duhail
+4,MF,Mohammed Waad,26,49,0,Al-Sadd
+6,MF,Abdulaziz Hatem,35,116,11,Al-Rayyan
+8,MF,Jassem Gaber,24,31,1,Al-Rayyan
+12,MF,Khalid Ali Sabah,24,2,0,Al-Sailiya
+17,MF,Mohamed Al-Mannai,22,8,0,Al-Shamal
+20,MF,Ahmed Fathy,33,46,0,Al-Arabi
+23,MF,Assim Madibo,29,49,0,Al-Wakrah
+7,FW,Ahmed Alaaeldin,33,66,9,Al-Rayyan
+9,FW,Mohammed Muntari,32,67,16,Al-Gharafa
+10,FW,Akram Afif,29,123,39,Al-Sadd
+11,FW,Edmilson Junior,31,14,0,Al-Duhail
+19,FW,Mohamed Khaled Gouda,21,7,0,Al-Arabi

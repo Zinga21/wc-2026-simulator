@@ -1,0 +1,24 @@
+Number,Position,Name,Age,Caps,Goals,Club
+1,GK,Sergio Rochet,32,25,0,Internacional
+12,GK,Franco Israel,25,5,0,Salernitana
+23,GK,Santiago Mele,27,5,0,Independiente
+2,DF,José María Giménez,31,90,8,Atlético Madrid
+3,DF,Diego Godín,41,160,8,Unattached
+4,DF,Ronald Araújo,27,25,1,Barcelona
+13,DF,Sebastián Coates,35,55,2,Sporting CP
+16,DF,Matías Viña,28,40,1,Flamengo
+17,DF,Mathías Olivera,28,20,1,Napoli
+22,DF,Guillermo Varela,33,15,0,Flamengo
+6,MF,Rodrigo Bentancur,29,55,5,Tottenham Hotspur
+7,MF,Federico Valverde,28,60,6,Real Madrid
+8,MF,Federico Bernardeschi,32,15,0,Toronto FC
+14,MF,Lucas Torreira,30,45,0,Galatasaray
+15,MF,Manuel Ugarte,25,25,0,Manchester United
+5,MF,Nicolás de la Cruz,28,30,5,Flamengo
+9,FW,Luis Suárez,39,140,70,Inter Miami
+10,FW,Giorgian de Arrascaeta,32,55,15,Flamengo
+11,FW,Darwin Núñez,27,30,10,Liverpool
+18,FW,Facundo Pellistri,24,25,2,Granada
+19,FW,Edinson Cavani,39,140,60,Boca Juniors
+20,FW,Agustín Canobbio,26,15,1,Athletico Paranaense
+21,FW,Maxi Araújo,24,10,1,Toluca

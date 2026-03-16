@@ -1,0 +1,24 @@
+Number,Position,Name,Age,Caps,Goals,Club
+1,GK,Mike Maignan,31,25,0,AC Milan
+16,GK,Brice Samba,32,5,0,Lens
+23,GK,Alphonse Areola,33,10,0,West Ham United
+2,DF,Benjamin Pavard,30,55,5,Inter Milan
+3,DF,Axel Disasi,27,10,0,Chelsea
+4,DF,Dayot Upamecano,27,35,2,Bayern Munich
+5,DF,Jules Koundé,27,35,1,Barcelona
+13,DF,Ibrahima Konaté,27,15,0,Liverpool
+17,DF,William Saliba,25,15,0,Arsenal
+21,DF,Theo Hernández,28,25,2,AC Milan
+22,DF,Jonathan Clauss,33,5,0,Marseille
+6,MF,Eduardo Camavinga,23,20,2,Real Madrid
+8,MF,Aurélien Tchouaméni,26,35,3,Real Madrid
+14,MF,Adrien Rabiot,31,45,5,Juventus
+18,MF,Warren Zaïre-Emery,20,10,1,Paris Saint-Germain
+7,FW,Kylian Mbappé (captain),27,80,45,Real Madrid
+9,FW,Olivier Giroud,39,135,60,LAFC
+10,FW,Ousmane Dembélé,29,45,10,Paris Saint-Germain
+11,FW,Christopher Nkunku,28,10,2,Chelsea
+12,FW,Randal Kolo Muani,27,15,2,Paris Saint-Germain
+15,FW,Marcus Thuram,28,15,2,Inter Milan
+19,FW,Bradley Barcola,22,5,1,Paris Saint-Germain
+20,FW,Kingsley Coman,29,55,10,Bayern Munich

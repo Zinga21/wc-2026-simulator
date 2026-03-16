@@ -1,0 +1,24 @@
+Number,Position,Name,Age,Caps,Goals,Club
+1,GK,Johny Placide,38,79,0,Bastia
+12,GK,Alexandre Pierre,25,12,0,Sochaux
+21,GK,Josué Duverger,25,6,0,Cosmos Koblenz
+2,DF,Carlens Arcus,29,51,1,Angers
+3,DF,Keeto Thermoncy,19,1,0,Young Boys
+4,DF,Ricardo Adé,35,55,2,LDU Quito
+5,DF,Hannes Delcroix,27,3,0,Lugano
+6,DF,Garven Metusala,26,15,0,Colorado Springs Switchbacks
+8,DF,Martin Expérience,27,17,0,Nancy
+13,DF,Duke Lacroix,32,13,2,Colorado Springs Switchbacks
+19,DF,Stéphane Lambese,30,24,1,Fleury
+10,MF,Jean‐Ricner Bellegarde,27,6,0,Wolverhampton Wanderers
+14,MF,Leverton Pierre,28,31,0,Vizela
+18,MF,Carl Sainté,23,24,0,El Paso Locomotive
+22,MF,Christopher Attys,25,15,3,Triestina
+23,MF,Danley Jean Jacques,25,27,6,Philadelphia Union
+7,FW,Derrick Etienne Jr.,29,45,8,Toronto FC
+9,FW,Duckens Nazon,31,74,44,Esteghlal
+11,FW,Don Deedson Louicius,25,28,10,FC Dallas
+15,FW,Ruben Providence,24,11,2,Almere City
+16,FW,Woobens Pacius,24,1,0,Nashville SC
+17,FW,Josué Casimir,24,4,0,Auxerre
+20,FW,Frantzdy Pierrot,30,47,33,Çaykur Rizespor

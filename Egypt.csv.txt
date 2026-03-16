@@ -1,0 +1,29 @@
+Number,Position,Name,Age,Caps,Goals,Club
+1,GK,Ahmed El Shenawy,34,30,0,Pyramids
+16,GK,Mohamed Sobhi,26,6,0,Zamalek
+23,GK,Mohamed El Shenawy,37,74,0,Al Ahly
+26,GK,Mostafa Shobeir,25,5,0,Al Ahly
+2,DF,Khaled Sobhi,30,7,0,Al Masry
+3,DF,Mohamed Hany,30,38,0,Al Ahly
+4,DF,Hossam Abdelmaguid,24,10,0,Zamalek
+5,DF,Ramy Rabia,32,42,5,Al Ain
+6,DF,Yasser Ibrahim,33,13,1,Al Ahly
+12,DF,Mohamed Hamdy,31,36,1,Pyramids
+13,DF,Ahmed Abou El Fotouh,27,36,1,Zamalek
+24,DF,Ahmed Eid,25,5,0,Al Masry
+28,DF,Mohamed Ismail,26,1,0,Zamalek
+8,MF,Emam Ashour,28,25,0,Al Ahly
+14,MF,Hamdy Fathy,31,60,3,Al-Wakrah
+15,MF,Mohamed Shehata,25,9,0,Zamalek
+17,MF,Mohanad Lasheen,29,19,0,Pyramids
+19,MF,Marwan Attia,27,31,1,Al Ahly
+27,MF,Mahmoud Saber,24,12,1,ZED
+7,FW,Trézéguet,31,92,22,Al Ahly
+9,FW,Salah Mohsen,27,10,1,Al Masry
+10,FW,Mohamed Salah,33,116,67,Liverpool
+11,FW,Mostafa Mohamed,28,60,14,Nantes
+18,FW,Mostafa Fathi,31,39,3,Pyramids
+20,FW,Ibrahim Adel,24,21,3,Nordsjælland
+21,FW,Osama Faisal,25,16,0,National Bank of Egypt
+22,FW,Omar Marmoush,27,45,10,Manchester City
+25,FW,Zizo,30,59,4,Al Ahly

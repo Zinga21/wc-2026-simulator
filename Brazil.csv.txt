@@ -1,0 +1,26 @@
+Number,Position,Name,Age,Caps,Goals,Club
+1,GK,John Victor,30,0,0,Nottingham Forest
+12,GK,Bento,26,6,0,Al-Nassr
+23,GK,Ederson,32,30,0,Fenerbahçe
+2,DF,Éder Militão,28,38,2,Real Madrid
+4,DF,Marquinhos (captain),31,103,7,Paris Saint-Germain
+6,DF,Alex Sandro,35,43,2,Flamengo
+13,DF,Danilo,34,67,1,Flamengo
+14,DF,Wesley,22,5,0,Roma
+15,DF,Fabrício Bruno,30,6,0,Cruzeiro
+16,DF,Caio Henrique,28,5,0,Monaco
+24,DF,Luciano Juba,26,0,0,Bahia
+25,DF,Paulo Henrique,29,2,1,Vasco da Gama
+5,MF,Casemiro,34,82,8,Manchester United
+8,MF,Bruno Guimarães,28,41,2,Newcastle United
+11,MF,Lucas Paquetá,28,61,12,Flamengo
+17,MF,Fabinho,32,30,0,Al-Ittihad
+18,MF,Andrey Santos,21,4,0,Chelsea
+7,FW,Vinícius Júnior,25,45,8,Real Madrid
+9,FW,Richarlison,28,54,20,Tottenham Hotspur
+10,FW,Rodrygo,25,37,9,Real Madrid
+19,FW,Luiz Henrique,25,11,2,Zenit Saint Petersburg
+20,FW,Estêvão,18,11,5,Chelsea
+21,FW,Matheus Cunha,26,19,1,Manchester United
+22,FW,João Pedro,24,6,0,Chelsea
+26,FW,Vitor Roque,21,2,0,Palmeiras

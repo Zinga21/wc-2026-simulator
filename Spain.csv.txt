@@ -1,0 +1,25 @@
+Number,Position,Name,Age,Caps,Goals,Club
+1,GK,Unai Simón,29,45,0,Athletic Bilbao
+13,GK,David Raya,31,8,0,Arsenal
+23,GK,Álex Remiro,31,1,0,Real Sociedad
+2,DF,Dani Carvajal,34,50,3,Real Madrid
+3,DF,Robin Le Normand,30,25,1,Real Sociedad
+4,DF,Inigo Martínez,35,30,1,Barcelona
+5,DF,José Luis Gayà,31,30,0,Valencia
+14,DF,Aymeric Laporte,32,30,2,Al-Nassr
+15,DF,Pau Cubarsí,19,5,0,Barcelona
+18,DF,Marc Cucurella,28,15,0,Chelsea
+20,DF,Álex Grimaldo,31,5,0,Bayer Leverkusen
+22,DF,Daniel Vivian,27,5,0,Athletic Bilbao
+6,MF,Pedri,24,35,5,Barcelona
+8,MF,Fabián Ruiz,30,25,4,Paris Saint-Germain
+10,MF,Dani Olmo,28,25,7,Barcelona
+16,MF,Rodri (captain),31,55,3,Manchester City
+18,MF,Mikel Merino,30,20,1,Arsenal
+21,MF,Álex Baena,25,10,2,Villarreal
+7,FW,Lamine Yamal,19,15,5,Barcelona
+9,FW,Gavi,22,30,5,Barcelona
+11,FW,Ferran Torres,26,45,15,Barcelona
+12,FW,Nico Williams,23,20,4,Athletic Bilbao
+17,FW,Álvaro Morata,34,75,35,Atlético Madrid
+19,FW,Joselu,36,15,5,Real Madrid

@@ -1,0 +1,23 @@
+Number,Position,Name,Age,Caps,Goals,Club
+1,GK,David Ospina,38,130,0,Atlético Nacional
+12,GK,Álvaro Montero,31,20,0,Millonarios
+22,GK,Camilo Vargas,37,15,0,Deportivo Cali
+2,DF,Daniel Muñoz,29,35,3,Crystal Palace
+3,DF,Jhon Lucumí,27,25,1,Leicester City
+4,DF,Carlos Cuesta,28,25,1,Genk
+5,DF,Davinson Sánchez,30,60,2,Tottenham Hotspur
+13,DF,Jeison Murillo,33,35,2,Marseille
+15,DF,Juan Camilo Cuesta,28,15,0,Atlético Nacional
+17,DF,Johan Mojica,33,35,1,Real Valladolid
+6,MF,Wilmar Barrios,32,70,1,Boca Juniors
+8,MF,Jorge Carrascal,29,20,3,Fluminense
+10,MF,James Rodríguez (captain),35,105,35,São Paulo
+14,MF,Luis Díaz,30,55,15,Liverpool
+16,MF,Jefferson Lerma,32,45,2,Crystal Palace
+18,MF,Richard Ríos,25,15,1,Palmeiras
+20,MF,Juan Cuadrado,38,105,10,Atlético Nacional
+7,FW,Jhon Córdoba,29,20,5,Cruz Azul
+9,FW,Radamel Falcao,41,110,40,Millonarios
+11,FW,Luis Díaz,30,55,15,Liverpool
+19,FW,Matías de los Santos,25,10,1,Atlético Nacional
+21,FW,Rafael Borré,31,30,5,Internacional

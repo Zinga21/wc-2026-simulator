@@ -1,0 +1,24 @@
+Number,Position,Name,Age,Caps,Goals,Club
+1,GK,Aymen Dahmen,26,30,0,ES Tunis
+16,GK,Mouez Hassen,32,18,0,Club Africain
+23,GK,Ali Ben Romdhane,28,10,0,Al Ahly
+2,DF,Montassar Talbi,27,35,1,FC Lorient
+3,DF,Alassane Ndao,30,15,0,ES Tunis
+4,DF,Wajdi Kechrida,30,30,1,Al Ahly
+5,DF,Ali Abdi,32,25,2,Stade Malherbe Caen
+6,DF,Dylan Bronn,30,40,2,Salernitana
+13,DF,Mohamed Amine Ben Amor,27,10,0,ES Tunis
+15,DF,Oussama Haddadi,34,25,0,Club Africain
+17,DF,Ellyes Skhiri,31,55,3,Eintracht Frankfurt
+18,DF,Yassine Meriah,33,70,4,ES Tunis
+8,MF,Aïssa Laïdouni,28,35,5,Union Berlin
+10,MF,Wahbi Khazri (captain),35,75,25,Montpellier
+14,MF,Anis Ben Slimane,26,25,5,Union Berlin
+20,MF,Hamza Rafia,26,15,1,US Lecce
+21,MF,Ferjani Sassi,33,70,7,Al Duhail
+22,MF,Seifeddine Jaziri,33,20,5,Zamalek
+7,FW,Youssef Msakni,36,90,20,Al Arabi
+9,FW,Issam Jebali,33,25,5,Aarhus
+11,FW,Elias Achouri,26,15,3,FC Copenhagen
+12,FW,Bassam Zarouri,23,5,1,ES Tunis
+19,FW,Taha Yassine Khenissi,34,50,10,Kuwait SC
