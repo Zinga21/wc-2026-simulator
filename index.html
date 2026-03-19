@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>WC 2026 Simulator • Groups A B C D E F G H I J K L (v3.47)</title>
+  <title>WC 2026 Simulator • Groups A B C D E F G H I J K L (v4.03)</title>
   <script src="https://cdn.tailwindcss.com"></script>
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
   <style>
@@ -17,13 +17,118 @@
     .score-box { background: #111; border: 3px solid #374151; min-width: 44px; height: 44px; font-size: 24px; font-weight: bold; cursor: pointer; display: flex; align-items: center; justify-content: center; color: #facc15; }
     .modal { animation: pop 0.3s cubic-bezier(0.34, 1.56, 0.64, 1); }
     @keyframes pop { from { opacity: 0; transform: scale(0.7); } to { opacity: 1; transform: scale(1); } }
+    
+    @keyframes shake {
+      0%, 100% { transform: translateX(0); }
+      10%, 30%, 50%, 70%, 90% { transform: translateX(-8px); }
+      20%, 40%, 60%, 80% { transform: translateX(8px); }
+    }
+    .shake { animation: shake 0.5s cubic-bezier(.36,.07,.19,.97) both; }
+
     .table-card { box-shadow: 0 0 22px rgba(250, 204, 21, 0.45); transition: all 0.3s; border: 3px solid transparent; }
     .table-card.active { border: 3px solid #facc15; box-shadow: 0 0 35px rgba(250, 204, 21, 0.6); }
     .table-card.dimmed { filter: brightness(0.5); transition: filter 0.3s ease; }
     .table-card:hover:not(.active) { border-color: #4ade80; }
-    #left-pane { max-height: calc(100vh - 180px); overflow-y: auto; scrollbar-width: thin; scrollbar-color: #22c55e #18181b; padding-bottom: 0; border-bottom: none; }
-    #timezone-select { background: #f1f5f9; color: #000000; border: 2px solid #22c55e; font-weight: 600; }
+    #left-pane { max-height: calc(100vh - 180px); overflow-y: auto; scrollbar-width: thin; scrollbar-color: #22c55e #18181b; }
     .squad-row:hover { background: #22c55e10; }
+
+    .goalscorer-select { 
+      background: #18181b; 
+      color: #facc15; 
+      border: none; 
+      outline: none; 
+      font-size: 15px; 
+      padding: 8px 12px; 
+      border-radius: 9999px; 
+      width: 170px; 
+      text-align: center; 
+    }
+
+    /* Navigation bar - positioned vertically on the far LEFT side of the browser. Default closed (50px wide). Slides open to the RIGHT. */
+    #nav-bar {
+      position: fixed;
+      left: 0;
+      top: 80px;
+      bottom: 0;
+      width: 50px;
+      background: #18181b;
+      border-right: 2px solid #facc15;
+      transition: width 0.4s cubic-bezier(0.34, 1.56, 0.64, 1);
+      z-index: 9999;
+      overflow: hidden;
+      box-shadow: 10px 0 30px rgba(0,0,0,0.6);
+    }
+    #nav-bar:hover {
+      width: 280px;
+    }
+    #nav-bar .nav-content {
+      width: 280px;
+      padding: 32px 20px;
+      opacity: 0;
+      transition: opacity 0.3s ease;
+    }
+    #nav-bar:hover .nav-content {
+      opacity: 1;
+    }
+    /* Vertical "Control Bar" text - placed above where arrow used to be, ~33% smaller (17px), disappears on hover */
+    #controlbar-label {
+      position: absolute;
+      left: 8px;
+      top: 45px;
+      writing-mode: vertical-rl;
+      text-orientation: mixed;
+      font-size: 17px;
+      font-weight: 700;
+      color: #facc15;
+      letter-spacing: 3px;
+      white-space: nowrap;
+      transition: opacity 0.3s ease;
+    }
+    #nav-bar:hover #controlbar-label {
+      opacity: 0;
+    }
+    /* Group buttons + special buttons in nav - exact same design (no hover colour inversion) */
+    .nav-group-btn,
+    .nav-special-btn {
+      font-family: 'Space Grotesk', sans-serif;
+      font-size: 22px;
+      font-weight: 500;
+      color: #facc15;
+      text-shadow: 0 0 11px #facc15;
+      border: 2px solid #6b7280;
+      padding: 12px 0;
+      margin-bottom: 8px;
+      width: 100%;
+      border-radius: 9999px;
+      transition: all 0.3s;
+      background: #18181b;
+    }
+    .nav-group-btn:hover,
+    .nav-special-btn:hover {
+      transform: scale(1.05);
+    }
+    /* Timezone select - exactly matches nav buttons (clear dark interior, yellow glowing text, grey border) - NO green glow on click */
+    #timezone-select {
+      background: #18181b;
+      color: #facc15;
+      border: 2px solid #6b7280;
+      font-family: 'Space Grotesk', sans-serif;
+      font-size: 22px;
+      font-weight: 500;
+      text-shadow: 0 0 11px #facc15;
+      padding: 12px 16px;
+      border-radius: 9999px;
+      transition: all 0.3s;
+      width: 100%;
+      max-width: 260px;
+    }
+    #timezone-select:hover {
+      transform: scale(1.05);
+    }
+    #timezone-select:focus {
+      outline: none;
+      box-shadow: none;
+    }
   </style>
 </head>
 <body class="min-h-screen pb-24">
@@ -36,8 +141,8 @@
         <h1 class="text-4xl font-bold tracking-tighter neon">WORLD CUP 2026</h1>
       </div>
       <div class="flex items-center gap-3">
-        <button onclick="resetAll()" class="bg-red-600 hover:bg-red-700 px-8 py-3 rounded-2xl font-semibold text-sm transition flex items-center gap-2"><i class="fas fa-trash"></i> Reset Scores</button>
-        <select id="timezone-select" onchange="changeTimezone(this.value)" class="px-6 py-3 rounded-2xl text-sm font-medium focus:outline-none focus:ring-4 focus:ring-green-500"></select>
+        <!-- Timezone select - styled to match nav buttons exactly + NO green glow on click -->
+        <select id="timezone-select" onchange="changeTimezone(this.value)" class="px-6 py-3 rounded-2xl text-sm font-medium focus:outline-none"></select>
       </div>
     </div>
   </header>
@@ -46,7 +151,7 @@
   <div class="max-w-[1920px] mx-auto pl-1 pr-5 py-10">
     <div class="flex gap-8">
       <!-- LEFT PANE - 12 scrollable tables -->
-      <div id="left-pane" class="w-5/12 bg-zinc-950 rounded-t-3xl rounded-b-none px-8 pt-8 pb-0 space-y-8 overflow-y-auto">
+      <div id="left-pane" class="w-5/12 bg-zinc-950 rounded-3xl px-8 pt-8 pb-0 space-y-8 overflow-y-auto">
 
         <!-- GROUP A -->
         <div onclick="switchGroup('A')" id="left-A" class="table-card bg-zinc-900 rounded-3xl px-8 py-3 cursor-pointer active">
@@ -310,25 +415,148 @@
     </div>
   </div>
 
+  <!-- NAVIGATION BAR - positioned vertically on the far LEFT side of the browser. Default closed (50px wide). Slides open to the RIGHT. -->
+  <div id="nav-bar">
+    <!-- Vertical "Control Bar" text - placed above where arrow used to be, ~33% smaller (17px), disappears on hover -->
+    <div id="controlbar-label">CONTROL BAR</div>
+    <div class="nav-content">
+      <!-- Reset Scores button - text now "Reset all Scores" -->
+      <button onclick="resetAll()" 
+              class="nav-special-btn flex items-center justify-center gap-3">
+        <i class="fas fa-trash"></i> Reset all Scores
+      </button>
+
+      <!-- Top Goalscorers button -->
+      <button onclick="showTopGoalscorersModal()" 
+              class="nav-special-btn flex items-center justify-center gap-3 mt-8">
+        <i class="fas fa-trophy"></i> Top Goalscorers
+      </button>
+
+      <!-- 3rd Place Battle button - now BELOW Top Goalscorers -->
+      <button onclick="showThirdPlaceBattleModal()" 
+              class="nav-special-btn flex items-center justify-center gap-3 mt-8">
+        <i class="fas fa-medal"></i> 3rd Place Battle
+      </button>
+
+      <!-- Group buttons A-L -->
+      <div class="mt-8 grid grid-cols-4 gap-2">
+        <button onclick="scrollToGroup('A')" class="nav-group-btn">A</button>
+        <button onclick="scrollToGroup('B')" class="nav-group-btn">B</button>
+        <button onclick="scrollToGroup('C')" class="nav-group-btn">C</button>
+        <button onclick="scrollToGroup('D')" class="nav-group-btn">D</button>
+        <button onclick="scrollToGroup('E')" class="nav-group-btn">E</button>
+        <button onclick="scrollToGroup('F')" class="nav-group-btn">F</button>
+        <button onclick="scrollToGroup('G')" class="nav-group-btn">G</button>
+        <button onclick="scrollToGroup('H')" class="nav-group-btn">H</button>
+        <button onclick="scrollToGroup('I')" class="nav-group-btn">I</button>
+        <button onclick="scrollToGroup('J')" class="nav-group-btn">J</button>
+        <button onclick="scrollToGroup('K')" class="nav-group-btn">K</button>
+        <button onclick="scrollToGroup('L')" class="nav-group-btn">L</button>
+      </div>
+    </div>
+  </div>
+
   <!-- SCORE MODAL -->
   <div id="score-modal" class="hidden fixed inset-0 bg-black/80 flex items-center justify-center z-[999]">
-    <div class="modal bg-zinc-900 rounded-3xl p-10 w-full max-w-md">
-      <h3 class="text-3xl font-bold mb-8 text-center" id="modal-match-name"></h3>
-      <div class="flex items-center justify-center gap-8">
-        <div class="text-center">
-          <div id="modal-home-team" class="font-bold text-2xl mb-3"></div>
-          <select id="modal-home-score" class="bg-zinc-800 text-6xl w-28 text-center rounded-2xl p-3 focus:outline-none focus:ring-4 focus:ring-green-500"></select>
+    <div id="score-modal-inner" class="modal bg-zinc-900 rounded-3xl p-8 w-full max-w-[540px] shadow-[0_0_40px_rgba(34,197,94,0.75)] border border-green-400/40">
+      
+      <!-- TEAM NAMES ROW -->
+      <div class="flex items-center justify-center gap-10">
+        <div class="text-center flex-1">
+          <div id="modal-home-team" class="font-semibold text-xl"></div>
         </div>
-        <div class="text-5xl text-lime-400">:</div>
-        <div class="text-center">
-          <div id="modal-away-team" class="font-bold text-2xl mb-3"></div>
-          <select id="modal-away-score" class="bg-zinc-800 text-6xl w-28 text-center rounded-2xl p-3 focus:outline-none focus:ring-4 focus:ring-green-500"></select>
+        <div class="text-center flex-1">
+          <div id="modal-away-team" class="font-semibold text-xl"></div>
         </div>
       </div>
-      <div class="flex gap-4 mt-12">
-        <button onclick="closeModal()" class="flex-1 py-5 bg-zinc-800 hover:bg-zinc-700 rounded-2xl font-semibold">Cancel</button>
-        <button onclick="saveModalScore()" class="flex-1 py-5 bg-green-500 hover:bg-green-600 text-black rounded-2xl font-bold">Save Scores</button>
+
+      <!-- YELLOW-GOLD LINE -->
+      <div class="w-full h-px bg-yellow-400 mt-4 mb-4"></div>
+
+      <!-- LOCKED BANNER -->
+      <div id="locked-banner" class="hidden bg-red-900/70 text-red-200 text-center py-2.5 rounded-2xl mb-6 font-bold text-sm tracking-wider">MATCH IS FINAL & LOCKED</div>
+
+      <!-- SCORE + GOALSCORERS ROW -->
+      <div class="flex items-center justify-center gap-10">
+        <!-- HOME SIDE -->
+        <div class="text-center flex-1">
+          <input id="modal-home-score" type="text" maxlength="2" autocomplete="off" spellcheck="false" inputmode="numeric"
+                 class="bg-zinc-800 text-4xl w-28 text-center rounded-2xl p-3 focus:outline-none focus:ring-4 focus:ring-green-500 mt-2" 
+                 oninput="let v = this.value.replace(/[^0-9]/g, ''); if (parseInt(v) > 14) v = '14'; this.value = v; updateGoalscorerBoxes();">
+          <div id="home-goalscorers" class="flex flex-wrap gap-3 mt-6 justify-center min-h-[200px]"></div>
+        </div>
+        
+        <!-- AWAY SIDE -->
+        <div class="text-center flex-1">
+          <input id="modal-away-score" type="text" maxlength="2" autocomplete="off" spellcheck="false" inputmode="numeric"
+                 class="bg-zinc-800 text-4xl w-28 text-center rounded-2xl p-3 focus:outline-none focus:ring-4 focus:ring-green-500 mt-2" 
+                 oninput="let v = this.value.replace(/[^0-9]/g, ''); if (parseInt(v) > 14) v = '14'; this.value = v; updateGoalscorerBoxes();">
+          <div id="away-goalscorers" class="flex flex-wrap gap-3 mt-6 justify-center min-h-[200px]"></div>
+        </div>
       </div>
+
+      <div id="score-error" class="hidden text-red-500 text-center mt-6 font-bold text-xl"></div>
+      <div class="flex gap-6 mt-12 justify-center">
+        <button onclick="closeModal()" id="modal-cancel-btn" class="w-28 py-3 bg-red-600 hover:bg-red-700 rounded-2xl font-semibold text-sm">Cancel</button>
+        <button onclick="saveModalScore()" id="modal-save-btn" class="w-28 py-3 bg-yellow-400 hover:bg-yellow-500 text-black rounded-2xl font-bold text-sm">Save Scores</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- TOP GOALSCORERS MODAL -->
+  <div id="top-goalscorers-modal" class="hidden fixed inset-0 bg-black/80 flex items-center justify-center z-[999]">
+    <div class="modal bg-zinc-900 rounded-3xl p-8 w-full max-w-[920px] shadow-[0_0_40px_rgba(34,197,94,0.75)] border border-green-400/40">
+      <div class="flex justify-between items-center mb-6 border-b border-yellow-400/30 pb-4">
+        <h3 class="text-4xl font-black neon flex items-center gap-3"><i class="fas fa-trophy text-yellow-400"></i> Top Goalscorers</h3>
+        <button onclick="closeTopGoalscorersModal()" class="text-5xl text-yellow-400 hover:text-white transition">×</button>
+      </div>
+      <div class="overflow-y-auto max-h-[65vh]">
+        <table class="w-full text-xl table-fixed">
+          <thead>
+            <tr class="text-lime-400 border-b border-yellow-400/30 sticky top-0 bg-zinc-900">
+              <th class="text-left pb-4 font-medium w-12">#</th>
+              <th class="text-left pb-4 font-medium">Name</th>
+              <th class="text-left pb-4 w-32">Country</th>
+              <th class="text-center pb-4 w-20">Age</th>
+              <th class="text-center pb-4 w-24">Position</th>
+              <th class="text-center pb-4 w-20 font-bold">Goals</th>
+            </tr>
+          </thead>
+          <tbody id="top-goalscorers-body" class="text-xl"></tbody>
+        </table>
+      </div>
+      <div class="text-center text-xs text-yellow-400/70 mt-4">Full data from CSV + your private LocalStorage (temporary view)</div>
+    </div>
+  </div>
+
+  <!-- 3RD PLACE BATTLE MODAL -->
+  <div id="third-place-modal" class="hidden fixed inset-0 bg-black/80 flex items-center justify-center z-[999]">
+    <div class="modal bg-zinc-900 rounded-3xl p-8 w-full max-w-[920px] shadow-[0_0_40px_rgba(34,197,94,0.75)] border border-green-400/40">
+      <div class="flex justify-between items-center mb-6 border-b border-yellow-400/30 pb-4">
+        <h3 class="text-4xl font-black neon flex items-center gap-3"><i class="fas fa-medal text-yellow-400"></i> 3RD PLACE BATTLE — TOP 8</h3>
+        <button onclick="closeThirdPlaceModal()" class="text-5xl text-yellow-400 hover:text-white transition">×</button>
+      </div>
+      <div class="overflow-y-auto max-h-[65vh]">
+        <table class="w-full text-xl table-fixed">
+          <thead>
+            <tr class="text-lime-400 border-b border-yellow-400/30 sticky top-0 bg-zinc-900">
+              <th class="text-left pb-4 font-medium w-12">#</th>
+              <th class="text-left pb-4 font-medium w-auto">TEAM</th>
+              <th class="text-center pb-4 w-12">Group</th>
+              <th class="text-center pb-4 w-10">P</th>
+              <th class="text-center pb-4 w-10">W</th>
+              <th class="text-center pb-4 w-10">D</th>
+              <th class="text-center pb-4 w-10">L</th>
+              <th class="text-center pb-4 w-10">GF</th>
+              <th class="text-center pb-4 w-10">GA</th>
+              <th class="text-center pb-4 w-10">GD</th>
+              <th class="text-center pb-4 w-10 font-bold">PTS</th>
+            </tr>
+          </thead>
+          <tbody id="third-place-body" class="text-xl"></tbody>
+        </table>
+      </div>
+      <div class="text-center text-xs text-yellow-400/70 mt-4">Best 8 third-placed teams from all 12 groups • Sorted by PTS → GD → GF → GA</div>
     </div>
   </div>
 
@@ -350,7 +578,7 @@
     </div>
   </div>
 
-  <!-- SQUAD MODAL - NAME NOW 200PX + TIGHTER AGE/CAPS/GOALS + SLIGHTLY NARROWER WINDOW -->
+  <!-- SQUAD MODAL -->
   <div id="squad-modal" class="hidden fixed inset-0 bg-black/80 flex items-center justify-center z-[999]">
     <div class="modal bg-zinc-900 rounded-3xl p-8 w-full max-w-[92vw] max-h-[90vh] overflow-hidden shadow-[0_0_40px_rgba(34,197,94,0.75)] border border-green-400/40">
       <div class="flex justify-between items-center mb-6 border-b border-yellow-400/30 pb-4">
@@ -381,6 +609,10 @@
   </div>
 
   <script>
+    // ==================================================
+    //  v4.02 — Green glow removed from Timezone button on click + "Reset all Scores" button text updated
+    // ==================================================
+
     const groups = {
       "A": { teams: ["Mexico","South Africa","Rep of Korea","Play-Off D"], codes: ["mx","za","kr",""],
         matches: [
@@ -395,7 +627,7 @@
       "B": { teams: ["Canada","Play-Off A","Qatar","Switzerland"], codes: ["ca","","qa","ch"],
         matches: [
           {id:0, day:"Fri", date:"12 Jun", time:"19:00", home:"Canada", away:"Play-Off A", stadium:"BMO Field", city:"Toronto", capacity:"45,736", photo:"images/bmo-field.jpg", official:"https://www.bmofield.com/"},
-          {id:1, day:"Sat", date:"13 Jun", time:"19:00", home:"Qatar", away:"Switzerland", stadium:"Levi's Stadium", city:"Santa Clara", capacity:"68,500", photo:"images/levis-stadium.jpg", official:"https://www.levisstadium.com/"},
+          {id:1, day:"Sat", date:"13 Jun", time:"19:00", home:"Qatar", away:"Switzerland", stadium:"Levi's Stadium", city:"San Francisco", capacity:"68,500", photo:"images/levis-stadium.jpg", official:"https://www.levisstadium.com/"},
           {id:2, day:"Thu", date:"18 Jun", time:"19:00", home:"Switzerland", away:"Play-Off A", stadium:"SoFi Stadium", city:"Los Angeles", capacity:"70,240", photo:"images/sofi-stadium.jpg", official:"https://sofi-stadium.com/"},
           {id:3, day:"Fri", date:"19 Jun", time:"22:00", home:"Canada", away:"Qatar", stadium:"BC Place", city:"Vancouver", capacity:"54,500", photo:"images/bc-place.jpg", official:"https://bcplace.com/"},
           {id:4, day:"Wed", date:"24 Jun", time:"19:00", home:"Switzerland", away:"Canada", stadium:"BC Place", city:"Vancouver", capacity:"54,500", photo:"images/bc-place.jpg", official:"https://bcplace.com/"},
@@ -404,11 +636,11 @@
       },
       "C": { teams: ["Brazil","Morocco","Haiti","Scotland"], codes: ["br","ma","ht","gb"],
         matches: [
-          {id:0, day:"Sat", date:"13 Jun", time:"22:00", home:"Brazil", away:"Morocco", stadium:"MetLife Stadium", city:"New York/New Jersey", capacity:"82,500", photo:"images/metlife-stadium.jpg", official:"https://metlifestadium.com/"},
-          {id:1, day:"Sat", date:"13 Jun", time:"01:00", home:"Haiti", away:"Scotland", stadium:"Gillette Stadium", city:"Foxborough", capacity:"65,878", photo:"images/gillette-stadium.jpg", official:"https://gillettestadium.com/"},
-          {id:2, day:"Fri", date:"19 Jun", time:"22:00", home:"Scotland", away:"Morocco", stadium:"Gillette Stadium", city:"Foxborough", capacity:"65,878", photo:"images/gillette-stadium.jpg", official:"https://gillettestadium.com/"},
+          {id:0, day:"Sat", date:"13 Jun", time:"22:00", home:"Brazil", away:"Morocco", stadium:"MetLife Stadium", city:"New York", capacity:"82,500", photo:"images/metlife-stadium.jpg", official:"https://metlifestadium.com/"},
+          {id:1, day:"Sat", date:"13 Jun", time:"01:00", home:"Haiti", away:"Scotland", stadium:"Gillette Stadium", city:"New England", capacity:"65,878", photo:"images/gillette-stadium.jpg", official:"https://gillettestadium.com/"},
+          {id:2, day:"Fri", date:"19 Jun", time:"22:00", home:"Scotland", away:"Morocco", stadium:"Gillette Stadium", city:"New England", capacity:"65,878", photo:"images/gillette-stadium.jpg", official:"https://gillettestadium.com/"},
           {id:3, day:"Fri", date:"19 Jun", time:"01:00", home:"Brazil", away:"Haiti", stadium:"Lincoln Financial Field", city:"Philadelphia", capacity:"69,796", photo:"images/lincoln-financial-field.jpg", official:"https://lincolnfinancialfield.com/"},
-          {id:4, day:"Wed", date:"24 Jun", time:"22:00", home:"Scotland", away:"Brazil", stadium:"Hard Rock Stadium", city:"Miami Gardens", capacity:"64,767", photo:"images/hard-rock-stadium.jpg", official:"https://hardrockstadium.com/"},
+          {id:4, day:"Wed", date:"24 Jun", time:"22:00", home:"Scotland", away:"Brazil", stadium:"Hard Rock Stadium", city:"Miami", capacity:"64,767", photo:"images/hard-rock-stadium.jpg", official:"https://hardrockstadium.com/"},
           {id:5, day:"Wed", date:"24 Jun", time:"22:00", home:"Morocco", away:"Haiti", stadium:"Mercedes-Benz Stadium", city:"Atlanta", capacity:"71,000", photo:"images/mercedes-benz-stadium.jpg", official:"https://mercedesbenzstadium.com/"}
         ]
       },
@@ -428,17 +660,17 @@
           {id:1, day:"Sun", date:"14 Jun", time:"23:00", home:"Ivory Coast", away:"Ecuador", stadium:"Lincoln Financial Field", city:"Philadelphia", capacity:"69,796", photo:"images/lincoln-financial-field.jpg", official:"https://lincolnfinancialfield.com/"},
           {id:2, day:"Sat", date:"20 Jun", time:"20:00", home:"Germany", away:"Ivory Coast", stadium:"BMO Field", city:"Toronto", capacity:"45,736", photo:"images/bmo-field.jpg", official:"https://www.bmofield.com/"},
           {id:3, day:"Sat", date:"20 Jun", time:"00:00", home:"Ecuador", away:"Curaçao", stadium:"Arrowhead Stadium", city:"Kansas City", capacity:"76,416", photo:"images/arrowhead-stadium.jpg", official:"https://arrowheadstadium.com/"},
-          {id:4, day:"Thu", date:"25 Jun", time:"20:00", home:"Ecuador", away:"Germany", stadium:"MetLife Stadium", city:"New York/New Jersey", capacity:"82,500", photo:"images/metlife-stadium.jpg", official:"https://metlifestadium.com/"},
+          {id:4, day:"Thu", date:"25 Jun", time:"20:00", home:"Ecuador", away:"Germany", stadium:"MetLife Stadium", city:"New York", capacity:"82,500", photo:"images/metlife-stadium.jpg", official:"https://metlifestadium.com/"},
           {id:5, day:"Thu", date:"25 Jun", time:"20:00", home:"Curaçao", away:"Ivory Coast", stadium:"Lincoln Financial Field", city:"Philadelphia", capacity:"69,796", photo:"images/lincoln-financial-field.jpg", official:"https://lincolnfinancialfield.com/"}
         ]
       },
       "F": { teams: ["Netherlands","Japan","Tunisia","Play-Off B"], codes: ["nl","jp","tn",""],
         matches: [
-          {id:0, day:"Sun", date:"14 Jun", time:"20:00", home:"Netherlands", away:"Japan", stadium:"AT&T Stadium", city:"Arlington", capacity:"80,000", photo:"images/atandt-stadium.jpg", official:"https://attstadium.com/"},
+          {id:0, day:"Sun", date:"14 Jun", time:"20:00", home:"Netherlands", away:"Japan", stadium:"AT&T Stadium", city:"Dallas", capacity:"80,000", photo:"images/atandt-stadium.jpg", official:"https://attstadium.com/"},
           {id:1, day:"Sun", date:"14 Jun", time:"02:00", home:"Play-Off B", away:"Tunisia", stadium:"Estadio BBVA", city:"Monterrey", capacity:"53,500", photo:"images/estadio-bbva.jpg", official:"https://www.estadiobbva.mx/"},
           {id:2, day:"Sat", date:"20 Jun", time:"17:00", home:"Netherlands", away:"Play-Off B", stadium:"NRG Stadium", city:"Houston", capacity:"72,220", photo:"images/nrg-stadium.jpg", official:"https://nrgstadium.com/"},
           {id:3, day:"Sat", date:"20 Jun", time:"04:00", home:"Tunisia", away:"Japan", stadium:"Estadio BBVA", city:"Monterrey", capacity:"53,500", photo:"images/estadio-bbva.jpg", official:"https://www.estadiobbva.mx/"},
-          {id:4, day:"Thu", date:"25 Jun", time:"23:00", home:"Japan", away:"Play-Off B", stadium:"AT&T Stadium", city:"Arlington", capacity:"80,000", photo:"images/atandt-stadium.jpg", official:"https://attstadium.com/"},
+          {id:4, day:"Thu", date:"25 Jun", time:"23:00", home:"Japan", away:"Play-Off B", stadium:"AT&T Stadium", city:"Dallas", capacity:"80,000", photo:"images/atandt-stadium.jpg", official:"https://attstadium.com/"},
           {id:5, day:"Thu", date:"25 Jun", time:"23:00", home:"Tunisia", away:"Netherlands", stadium:"Arrowhead Stadium", city:"Kansas City", capacity:"76,416", photo:"images/arrowhead-stadium.jpg", official:"https://arrowheadstadium.com/"}
         ]
       },
@@ -455,38 +687,38 @@
       "H": { teams: ["Spain","Uruguay","Saudi Arabia","Cape Verde"], codes: ["es","uy","sa","cv"],
         matches: [
           {id:0, day:"Mon", date:"15 Jun", time:"20:00", home:"Spain", away:"Cape Verde", stadium:"Mercedes-Benz Stadium", city:"Atlanta", capacity:"71,000", photo:"images/mercedes-benz-stadium.jpg", official:"https://mercedesbenzstadium.com/"},
-          {id:1, day:"Mon", date:"15 Jun", time:"22:00", home:"Saudi Arabia", away:"Uruguay", stadium:"Hard Rock Stadium", city:"Miami Gardens", capacity:"64,767", photo:"images/hard-rock-stadium.jpg", official:"https://hardrockstadium.com/"},
+          {id:1, day:"Mon", date:"15 Jun", time:"22:00", home:"Saudi Arabia", away:"Uruguay", stadium:"Hard Rock Stadium", city:"Miami", capacity:"64,767", photo:"images/hard-rock-stadium.jpg", official:"https://hardrockstadium.com/"},
           {id:2, day:"Sun", date:"21 Jun", time:"20:00", home:"Spain", away:"Saudi Arabia", stadium:"Mercedes-Benz Stadium", city:"Atlanta", capacity:"71,000", photo:"images/mercedes-benz-stadium.jpg", official:"https://mercedesbenzstadium.com/"},
-          {id:3, day:"Sun", date:"21 Jun", time:"22:00", home:"Uruguay", away:"Cape Verde", stadium:"Hard Rock Stadium", city:"Miami Gardens", capacity:"64,767", photo:"images/hard-rock-stadium.jpg", official:"https://hardrockstadium.com/"},
+          {id:3, day:"Sun", date:"21 Jun", time:"22:00", home:"Uruguay", away:"Cape Verde", stadium:"Hard Rock Stadium", city:"Miami", capacity:"64,767", photo:"images/hard-rock-stadium.jpg", official:"https://hardrockstadium.com/"},
           {id:4, day:"Fri", date:"26 Jun", time:"20:00", home:"Cape Verde", away:"Saudi Arabia", stadium:"NRG Stadium", city:"Houston", capacity:"72,220", photo:"images/nrg-stadium.jpg", official:"https://nrgstadium.com/"},
           {id:5, day:"Fri", date:"26 Jun", time:"22:00", home:"Uruguay", away:"Spain", stadium:"Estadio Akron", city:"Guadalajara", capacity:"49,850", photo:"images/estadio-akron.jpg", official:"https://estadioakron.mx/"}
         ]
       },
       "I": { teams: ["France","Senegal","Norway","Play-Off I"], codes: ["fr","sn","no",""],
         matches: [
-          {id:0, day:"Tue", date:"16 Jun", time:"19:00", home:"France", away:"Senegal", stadium:"MetLife Stadium", city:"New York/New Jersey", capacity:"82,500", photo:"images/metlife-stadium.jpg", official:"https://metlifestadium.com/"},
-          {id:1, day:"Tue", date:"16 Jun", time:"22:00", home:"Play-Off I", away:"Norway", stadium:"Gillette Stadium", city:"Foxborough", capacity:"65,878", photo:"images/gillette-stadium.jpg", official:"https://gillettestadium.com/"},
-          {id:2, day:"Mon", date:"22 Jun", time:"00:00", home:"Norway", away:"Senegal", stadium:"MetLife Stadium", city:"New York/New Jersey", capacity:"82,500", photo:"images/metlife-stadium.jpg", official:"https://metlifestadium.com/"},
+          {id:0, day:"Tue", date:"16 Jun", time:"19:00", home:"France", away:"Senegal", stadium:"MetLife Stadium", city:"New York", capacity:"82,500", photo:"images/metlife-stadium.jpg", official:"https://metlifestadium.com/"},
+          {id:1, day:"Tue", date:"16 Jun", time:"22:00", home:"Play-Off I", away:"Norway", stadium:"Gillette Stadium", city:"New England", capacity:"65,878", photo:"images/gillette-stadium.jpg", official:"https://gillettestadium.com/"},
+          {id:2, day:"Mon", date:"22 Jun", time:"00:00", home:"Norway", away:"Senegal", stadium:"MetLife Stadium", city:"New York", capacity:"82,500", photo:"images/metlife-stadium.jpg", official:"https://metlifestadium.com/"},
           {id:3, day:"Mon", date:"22 Jun", time:"21:00", home:"France", away:"Play-Off I", stadium:"Lincoln Financial Field", city:"Philadelphia", capacity:"69,796", photo:"images/lincoln-financial-field.jpg", official:"https://lincolnfinancialfield.com/"},
-          {id:4, day:"Fri", date:"26 Jun", time:"19:00", home:"Norway", away:"France", stadium:"Gillette Stadium", city:"Foxborough", capacity:"65,878", photo:"images/gillette-stadium.jpg", official:"https://gillettestadium.com/"},
+          {id:4, day:"Fri", date:"26 Jun", time:"19:00", home:"Norway", away:"France", stadium:"Gillette Stadium", city:"New England", capacity:"65,878", photo:"images/gillette-stadium.jpg", official:"https://gillettestadium.com/"},
           {id:5, day:"Fri", date:"26 Jun", time:"19:00", home:"Senegal", away:"Play-Off I", stadium:"BMO Field", city:"Toronto", capacity:"45,736", photo:"images/bmo-field.jpg", official:"https://www.bmofield.com/"}
         ]
       },
       "J": { teams: ["Argentina","Algeria","Austria","Jordan"], codes: ["ar","dz","at","jo"],
         matches: [
           {id:0, day:"Tue", date:"16 Jun", time:"19:00", home:"Argentina", away:"Algeria", stadium:"Arrowhead Stadium", city:"Kansas City", capacity:"76,416", photo:"images/arrowhead-stadium.jpg", official:"https://arrowheadstadium.com/"},
-          {id:1, day:"Tue", date:"16 Jun", time:"22:00", home:"Austria", away:"Jordan", stadium:"Levi's Stadium", city:"Santa Clara", capacity:"68,500", photo:"images/levis-stadium.jpg", official:"https://www.levisstadium.com/"},
-          {id:2, day:"Mon", date:"22 Jun", time:"20:00", home:"Argentina", away:"Austria", stadium:"AT&T Stadium", city:"Arlington", capacity:"80,000", photo:"images/atandt-stadium.jpg", official:"https://attstadium.com/"},
-          {id:3, day:"Mon", date:"22 Jun", time:"22:00", home:"Jordan", away:"Algeria", stadium:"Levi's Stadium", city:"Santa Clara", capacity:"68,500", photo:"images/levis-stadium.jpg", official:"https://www.levisstadium.com/"},
+          {id:1, day:"Tue", date:"16 Jun", time:"22:00", home:"Austria", away:"Jordan", stadium:"Levi's Stadium", city:"San Francisco", capacity:"68,500", photo:"images/levis-stadium.jpg", official:"https://www.levisstadium.com/"},
+          {id:2, day:"Mon", date:"22 Jun", time:"20:00", home:"Argentina", away:"Austria", stadium:"AT&T Stadium", city:"Dallas", capacity:"80,000", photo:"images/atandt-stadium.jpg", official:"https://attstadium.com/"},
+          {id:3, day:"Mon", date:"22 Jun", time:"22:00", home:"Jordan", away:"Algeria", stadium:"Levi's Stadium", city:"San Francisco", capacity:"68,500", photo:"images/levis-stadium.jpg", official:"https://www.levisstadium.com/"},
           {id:4, day:"Fri", date:"27 Jun", time:"19:00", home:"Algeria", away:"Austria", stadium:"Arrowhead Stadium", city:"Kansas City", capacity:"76,416", photo:"images/arrowhead-stadium.jpg", official:"https://arrowheadstadium.com/"},
-          {id:5, day:"Fri", date:"27 Jun", time:"22:00", home:"Jordan", away:"Argentina", stadium:"AT&T Stadium", city:"Arlington", capacity:"80,000", photo:"images/atandt-stadium.jpg", official:"https://attstadium.com/"}
+          {id:5, day:"Fri", date:"27 Jun", time:"22:00", home:"Jordan", away:"Argentina", stadium:"AT&T Stadium", city:"Dallas", capacity:"80,000", photo:"images/atandt-stadium.jpg", official:"https://attstadium.com/"}
         ]
       },
       "K": { teams: ["Portugal","Colombia","Uzbekistan","Play-Off K"], codes: ["pt","co","uz",""],
         matches: [
           {id:0, day:"Wed", date:"17 Jun", time:"20:00", home:"Portugal", away:"Play-Off K", stadium:"NRG Stadium", city:"Houston", capacity:"72,220", photo:"images/nrg-stadium.jpg", official:"https://nrgstadium.com/"},
           {id:1, day:"Wed", date:"17 Jun", time:"22:00", home:"Uzbekistan", away:"Colombia", stadium:"Estadio Akron", city:"Guadalajara", capacity:"49,850", photo:"images/estadio-akron.jpg", official:"https://estadioakron.mx/"},
-          {id:2, day:"Tue", date:"23 Jun", time:"20:00", home:"Portugal", away:"Uzbekistan", stadium:"Hard Rock Stadium", city:"Miami Gardens", capacity:"64,767", photo:"images/hard-rock-stadium.jpg", official:"https://hardrockstadium.com/"},
+          {id:2, day:"Tue", date:"23 Jun", time:"20:00", home:"Portugal", away:"Uzbekistan", stadium:"Hard Rock Stadium", city:"Miami", capacity:"64,767", photo:"images/hard-rock-stadium.jpg", official:"https://hardrockstadium.com/"},
           {id:3, day:"Tue", date:"23 Jun", time:"22:00", home:"Colombia", away:"Play-Off K", stadium:"Mercedes-Benz Stadium", city:"Atlanta", capacity:"71,000", photo:"images/mercedes-benz-stadium.jpg", official:"https://mercedesbenzstadium.com/"},
           {id:4, day:"Sat", date:"27 Jun", time:"19:00", home:"Uzbekistan", away:"Portugal", stadium:"NRG Stadium", city:"Houston", capacity:"72,220", photo:"images/nrg-stadium.jpg", official:"https://nrgstadium.com/"},
           {id:5, day:"Sat", date:"27 Jun", time:"22:00", home:"Play-Off K", away:"Colombia", stadium:"Estadio Akron", city:"Guadalajara", capacity:"49,850", photo:"images/estadio-akron.jpg", official:"https://estadioakron.mx/"}
@@ -494,28 +726,36 @@
       },
       "L": { teams: ["England","Croatia","Ghana","Panama"], codes: ["gb","hr","gh","pa"],
         matches: [
-          {id:0, day:"Fri", date:"17 Jun", time:"20:00", home:"England", away:"Croatia", stadium:"AT&T Stadium", city:"Arlington", capacity:"80,000", photo:"images/atandt-stadium.jpg", official:"https://attstadium.com/"},
+          {id:0, day:"Fri", date:"17 Jun", time:"20:00", home:"England", away:"Croatia", stadium:"AT&T Stadium", city:"Dallas", capacity:"80,000", photo:"images/atandt-stadium.jpg", official:"https://attstadium.com/"},
           {id:1, day:"Fri", date:"17 Jun", time:"23:00", home:"Ghana", away:"Panama", stadium:"BMO Field", city:"Toronto", capacity:"45,736", photo:"images/bmo-field.jpg", official:"https://www.bmofield.com/"},
-          {id:2, day:"Tue", date:"23 Jun", time:"20:00", home:"England", away:"Ghana", stadium:"Gillette Stadium", city:"Foxborough", capacity:"65,878", photo:"images/gillette-stadium.jpg", official:"https://gillettestadium.com/"},
+          {id:2, day:"Tue", date:"23 Jun", time:"20:00", home:"England", away:"Ghana", stadium:"Gillette Stadium", city:"New England", capacity:"65,878", photo:"images/gillette-stadium.jpg", official:"https://gillettestadium.com/"},
           {id:3, day:"Tue", date:"23 Jun", time:"23:00", home:"Panama", away:"Croatia", stadium:"BMO Field", city:"Toronto", capacity:"45,736", photo:"images/bmo-field.jpg", official:"https://www.bmofield.com/"},
-          {id:4, day:"Sat", date:"27 Jun", time:"21:00", home:"Panama", away:"England", stadium:"MetLife Stadium", city:"New York/New Jersey", capacity:"82,500", photo:"images/metlife-stadium.jpg", official:"https://metlifestadium.com/"},
+          {id:4, day:"Sat", date:"27 Jun", time:"21:00", home:"Panama", away:"England", stadium:"MetLife Stadium", city:"New York", capacity:"82,500", photo:"images/metlife-stadium.jpg", official:"https://metlifestadium.com/"},
           {id:5, day:"Sat", date:"27 Jun", time:"21:00", home:"Croatia", away:"Ghana", stadium:"Lincoln Financial Field", city:"Philadelphia", capacity:"69,796", photo:"images/lincoln-financial-field.jpg", official:"https://lincolnfinancialfield.com/"}
         ]
       }
     };
 
-    let scores = {};
+    let scores = JSON.parse(localStorage.getItem('wc2026_scores')) || {};
     Object.keys(groups).forEach(g => {
-      scores[g] = {};
-      groups[g].matches.forEach(m => scores[g][m.id] = {home: " ", away: " "});
+      if (!scores[g]) scores[g] = {};
+      groups[g].matches.forEach(m => {
+        if (!scores[g][m.id]) {
+          scores[g][m.id] = {home: " ", away: " ", homeScorers: [], awayScorers: [], locked: false};
+        }
+      });
     });
+
+    let playerStats = JSON.parse(localStorage.getItem('playerStats')) || {};
 
     let currentGroup = "A";
     let currentMatchId = null;
+    let currentHomeTeam = "";
+    let currentAwayTeam = "";
     let userTimezone = localStorage.getItem('userTimezone') || 'UTC';
 
     const timezones = [
-      {value: 'UTC', label: 'UTC — Coordinated Universal Time'},
+      {value: 'UTC', label: 'UTC - Time Zone'},
       {value: 'Europe/London', label: 'London, UK (GMT/BST)'},
       {value: 'Europe/Paris', label: 'Paris, France (CET/CEST)'},
       {value: 'Africa/Johannesburg', label: 'Johannesburg, South Africa (SAST)'},
@@ -545,6 +785,54 @@
       return team.replace(/ /g, '_').replace(/\./g, '').replace(/-/g, '') + '.csv.txt';
     }
 
+    async function getPlayerFullInfo(team, playerName) {
+      const filename = getFilename(team);
+      try {
+        const r = await fetch(filename);
+        if (!r.ok) return {age: "?", position: "?"};
+        const csvText = await r.text();
+        const lines = csvText.trim().split('\n');
+        for (let line of lines.slice(1)) {
+          if (!line.trim()) continue;
+          const cols = line.split(',');
+          if (cols.length >= 4) {
+            const name = cols[2].trim();
+            if (name === playerName) {
+              return {
+                age: cols[3].trim() || "?",
+                position: cols[1].trim() || "?"
+              };
+            }
+          }
+        }
+      } catch (e) {}
+      return {age: "?", position: "?"};
+    }
+
+    async function getAllPlayers(teamName) {
+      const filename = getFilename(teamName);
+      try {
+        const r = await fetch(filename);
+        if (!r.ok) return [];
+        const csvText = await r.text();
+        const lines = csvText.trim().split('\n');
+        const players = [];
+        lines.slice(1).forEach(line => {
+          if (!line.trim()) return;
+          const cols = line.split(',');
+          if (cols.length >= 3) {
+            const name = cols[2].trim();
+            if (name && !/^\d+$/.test(name)) {
+              players.push(name);
+            }
+          }
+        });
+        return players;
+      } catch (e) {
+        return [];
+      }
+    }
+
     function getLocalDateTime(m, tz) {
       const [dStr] = m.date.split(' ');
       const day = dStr.padStart(2, '0');
@@ -572,7 +860,7 @@
       const g = groups[groupKey];
       let table = g.teams.map(team => ({team, p:0, w:0, d:0, l:0, gf:0, ga:0, gd:0, pts:0}));
       g.matches.forEach(m => {
-        const s = scores[groupKey][m.id];
+        const s = scores[groupKey][m.id] || {home: " ", away: " "};
         if (typeof s.home === 'number' && typeof s.away === 'number') {
           const hIdx = g.teams.indexOf(m.home);
           const aIdx = g.teams.indexOf(m.away);
@@ -611,7 +899,8 @@
             <td class="text-center py-4 w-10 font-bold text-lime-400">${r.pts}</td>
           </tr>`;
         });
-        document.getElementById(`standings-body-${g}`).innerHTML = html;
+        const tbody = document.getElementById(`standings-body-${g}`);
+        if (tbody) tbody.innerHTML = html || '<tr><td colspan="9" class="text-center py-12 text-yellow-400">No matches played yet</td></tr>';
       });
     }
 
@@ -624,14 +913,16 @@
     function renderRightMatches(groupKey) {
       currentGroup = groupKey;
       ['A','B','C','D','E','F','G','H','I','J','K','L'].forEach(g => {
-        document.getElementById(`left-${g}`).classList.toggle('active', groupKey === g);
+        const el = document.getElementById(`left-${g}`);
+        if (el) el.classList.toggle('active', groupKey === g);
       });
       updateDimming();
 
       let matchHTML = '';
       groups[groupKey].matches.forEach(m => {
-        const s = scores[groupKey][m.id];
+        const s = scores[groupKey][m.id] || {home: " ", away: " ", locked: false};
         const local = getLocalDateTime(m, userTimezone);
+        const isLocked = !!s.locked;
 
         matchHTML += `
           <div class="card bg-zinc-900 rounded-3xl overflow-hidden">
@@ -648,9 +939,9 @@
                   <div class="text-xl font-medium">${m.home}</div>
                 </div>
                 <div class="flex items-center gap-px">
-                  <div onclick="editScore('${groupKey}',${m.id})" class="score-box rounded-2xl">${typeof s.home === 'number' ? s.home : ' '}</div>
-                  <div class="text-white text-2xl px-1">:</div>
-                  <div onclick="editScore('${groupKey}',${m.id})" class="score-box rounded-2xl">${typeof s.away === 'number' ? s.away : ' '}</div>
+                  <div onclick="editScore('${groupKey}',${m.id})" class="score-box rounded-2xl ${isLocked ? 'locked-score' : ''}">${typeof s.home === 'number' ? s.home : ' '}</div>
+                  <div onclick="editScore('${groupKey}',${m.id})" class="text-white text-2xl px-1 cursor-pointer hover:text-lime-400 transition">:</div>
+                  <div onclick="editScore('${groupKey}',${m.id})" class="score-box rounded-2xl ${isLocked ? 'locked-score' : ''}">${typeof s.away === 'number' ? s.away : ' '}</div>
                 </div>
                 <div onclick="showSquad('${groupKey}', '${m.away.replace(/'/g, "\\'")}')" class="text-left min-w-[130px] cursor-pointer hover:text-lime-400">
                   <div class="text-xl font-medium">${m.away}</div>
@@ -660,6 +951,7 @@
             </div>
             <div class="px-4 py-px text-center text-lime-400 text-lg">
               ${local.day} ${local.date} • ${local.time}
+              ${isLocked ? ' <span class="text-red-500 text-xs">LOCKED</span>' : ''}
             </div>
           </div>`;
       });
@@ -670,33 +962,200 @@
       renderRightMatches(groupKey);
     }
 
-    function editScore(groupKey, matchId) {
+    function scrollToGroup(g) {
+      const el = document.getElementById('left-' + g);
+      const pane = document.getElementById('left-pane');
+      if (el && pane) {
+        const target = el.offsetTop - (pane.clientHeight - el.clientHeight) / 2;
+        pane.scrollTo({
+          top: Math.max(0, target),
+          behavior: 'smooth'
+        });
+      }
+      switchGroup(g);
+    }
+
+    async function editScore(groupKey, matchId) {
+      let s = scores[groupKey][matchId] || {home: " ", away: " ", homeScorers: [], awayScorers: [], locked: false};
+
       currentMatchId = matchId;
       const g = groups[groupKey];
       const m = g.matches.find(x => x.id === matchId);
-      const s = scores[groupKey][matchId];
 
-      document.getElementById('modal-match-name').textContent = `${m.home} vs ${m.away}`;
+      currentHomeTeam = m.home;
+      currentAwayTeam = m.away;
+
       document.getElementById('modal-home-team').textContent = m.home;
       document.getElementById('modal-away-team').textContent = m.away;
 
-      const homeVal = typeof s.home === 'number' ? s.home : 0;
-      const awayVal = typeof s.away === 'number' ? s.away : 0;
+      const homeInput = document.getElementById('modal-home-score');
+      const awayInput = document.getElementById('modal-away-score');
+      homeInput.value = typeof s.home === 'number' ? s.home : "";
+      awayInput.value = typeof s.away === 'number' ? s.away : "";
 
-      const homeSelect = document.getElementById('modal-home-score');
-      const awaySelect = document.getElementById('modal-away-score');
-      homeSelect.innerHTML = awaySelect.innerHTML = '';
-      for (let i = 0; i <= 19; i++) {
-        const opt1 = new Option(i, i); if(i===homeVal) opt1.selected = true; homeSelect.appendChild(opt1);
-        const opt2 = new Option(i, i); if(i===awayVal) opt2.selected = true; awaySelect.appendChild(opt2);
-      }
+      document.getElementById('locked-banner').classList.toggle('hidden', !s.locked);
+      document.getElementById('score-error').classList.add('hidden');
       document.getElementById('score-modal').classList.remove('hidden');
+
+      await updateGoalscorerBoxes();
+
+      const homeSelects = document.querySelectorAll('#home-goalscorers select');
+      const awaySelects = document.querySelectorAll('#away-goalscorers select');
+      s.homeScorers.forEach((val, i) => { if (homeSelects[i]) homeSelects[i].value = val; });
+      s.awayScorers.forEach((val, i) => { if (awaySelects[i]) awaySelects[i].value = val; });
+
+      const isLocked = !!s.locked;
+      homeInput.readOnly = isLocked;
+      awayInput.readOnly = isLocked;
+      homeSelects.forEach(sel => sel.disabled = isLocked);
+      awaySelects.forEach(sel => sel.disabled = isLocked);
+
+      const saveBtn = document.getElementById('modal-save-btn');
+      saveBtn.style.display = isLocked ? 'none' : 'block';
+
+      const cancelBtn = document.getElementById('modal-cancel-btn');
+      cancelBtn.textContent = isLocked ? 'Close' : 'Cancel';
     }
 
-    function saveModalScore() {
-      const home = parseInt(document.getElementById('modal-home-score').value);
-      const away = parseInt(document.getElementById('modal-away-score').value);
-      scores[currentGroup][currentMatchId] = {home, away};
+    async function updateGoalscorerBoxes() {
+      const homeScore = parseInt(document.getElementById('modal-home-score').value) || 0;
+      const awayScore = parseInt(document.getElementById('modal-away-score').value) || 0;
+
+      const homeDiv = document.getElementById('home-goalscorers');
+      homeDiv.innerHTML = '';
+      const homePlayers = await getAllPlayers(currentHomeTeam);
+      for (let i = 0; i < homeScore; i++) {
+        const sel = document.createElement('select');
+        sel.className = 'goalscorer-select';
+        sel.innerHTML = `
+          <option value="">Goalscorer</option>
+          <option value="Own Goal">Own Goal</option>
+        `;
+        homePlayers.forEach(p => {
+          const opt = document.createElement('option');
+          opt.value = p;
+          opt.textContent = p;
+          sel.appendChild(opt);
+        });
+        homeDiv.appendChild(sel);
+      }
+
+      const awayDiv = document.getElementById('away-goalscorers');
+      awayDiv.innerHTML = '';
+      const awayPlayers = await getAllPlayers(currentAwayTeam);
+      for (let i = 0; i < awayScore; i++) {
+        const sel = document.createElement('select');
+        sel.className = 'goalscorer-select';
+        sel.innerHTML = `
+          <option value="">Goalscorer</option>
+          <option value="Own Goal">Own Goal</option>
+        `;
+        awayPlayers.forEach(p => {
+          const opt = document.createElement('option');
+          opt.value = p;
+          opt.textContent = p;
+          sel.appendChild(opt);
+        });
+        awayDiv.appendChild(sel);
+      }
+    }
+
+    async function saveModalScore() {
+      const homeInput = document.getElementById('modal-home-score');
+      const awayInput = document.getElementById('modal-away-score');
+
+      const homeStr = homeInput.value.trim();
+      const awayStr = awayInput.value.trim();
+
+      const home = parseInt(homeStr);
+      const away = parseInt(awayStr);
+
+      const errorDiv = document.getElementById('score-error');
+      const modalInner = document.getElementById('score-modal-inner');
+
+      const homeGoalscorers = document.querySelectorAll('#home-goalscorers select');
+      const awayGoalscorers = document.querySelectorAll('#away-goalscorers select');
+
+      if (homeStr === "" || awayStr === "" || isNaN(home) || home < 0 || home > 14 || isNaN(away) || away < 0 || away > 14) {
+        errorDiv.textContent = "Only 0-14 goals allowed!";
+        errorDiv.classList.remove('hidden');
+        modalInner.classList.add('shake');
+        setTimeout(() => modalInner.classList.remove('shake'), 600);
+        setTimeout(() => errorDiv.classList.add('hidden'), 2800);
+        return;
+      }
+
+      let goalscorersComplete = true;
+      for (let s of homeGoalscorers) {
+        if (s.value === "") { goalscorersComplete = false; break; }
+      }
+      if (goalscorersComplete) {
+        for (let s of awayGoalscorers) {
+          if (s.value === "") { goalscorersComplete = false; break; }
+        }
+      }
+
+      if (!goalscorersComplete) {
+        errorDiv.textContent = "Complete all Goalscorers";
+        errorDiv.classList.remove('hidden');
+        modalInner.classList.add('shake');
+        setTimeout(() => modalInner.classList.remove('shake'), 600);
+        setTimeout(() => errorDiv.classList.add('hidden'), 2800);
+        return;
+      }
+
+      if (!confirm("Are these scores correct?\n\nHome: " + home + "   Away: " + away + "\n\nClick OK to lock this match permanently.")) {
+        return;
+      }
+
+      const homeScorers = Array.from(homeGoalscorers).map(sel => sel.value);
+      const awayScorers = Array.from(awayGoalscorers).map(sel => sel.value);
+
+      scores[currentGroup][currentMatchId] = {home, away, homeScorers, awayScorers, locked: true};
+
+      const homeGoalscorersList = document.querySelectorAll('#home-goalscorers select');
+      for (let sel of homeGoalscorersList) {
+        const player = sel.value;
+        if (player && player !== "Own Goal") {
+          const key = `${player}-${currentHomeTeam}`;
+          if (!playerStats[key]) {
+            const info = await getPlayerFullInfo(currentHomeTeam, player);
+            playerStats[key] = {
+              name: player,
+              age: info.age,
+              position: info.position,
+              country: currentHomeTeam,
+              goals: 1
+            };
+          } else {
+            playerStats[key].goals = (playerStats[key].goals || 0) + 1;
+          }
+        }
+      }
+
+      const awayGoalscorersList = document.querySelectorAll('#away-goalscorers select');
+      for (let sel of awayGoalscorersList) {
+        const player = sel.value;
+        if (player && player !== "Own Goal") {
+          const key = `${player}-${currentAwayTeam}`;
+          if (!playerStats[key]) {
+            const info = await getPlayerFullInfo(currentAwayTeam, player);
+            playerStats[key] = {
+              name: player,
+              age: info.age,
+              position: info.position,
+              country: currentAwayTeam,
+              goals: 1
+            };
+          } else {
+            playerStats[key].goals = (playerStats[key].goals || 0) + 1;
+          }
+        }
+      }
+
+      localStorage.setItem('wc2026_scores', JSON.stringify(scores));
+      localStorage.setItem('playerStats', JSON.stringify(playerStats));
+
       closeModal();
       renderLeftTables();
       renderRightMatches(currentGroup);
@@ -750,9 +1209,108 @@
       document.getElementById('squad-modal').classList.add('hidden');
     }
 
+    function showTopGoalscorersModal() {
+      playerStats = JSON.parse(localStorage.getItem('playerStats')) || {};
+
+      const tbody = document.getElementById('top-goalscorers-body');
+      tbody.innerHTML = '';
+
+      const sortedPlayers = Object.values(playerStats)
+        .sort((a, b) => (b.goals || 0) - (a.goals || 0));
+
+      if (sortedPlayers.length === 0) {
+        tbody.innerHTML = `<tr><td colspan="6" class="text-center py-12 text-yellow-400">No goals scored yet!<br>Play some matches and save scores first.</td></tr>`;
+      } else {
+        sortedPlayers.forEach((p, index) => {
+          tbody.innerHTML += `
+            <tr class="border-b border-zinc-700">
+              <td class="py-4 text-center font-bold text-lime-400">${index + 1}</td>
+              <td class="py-4 font-semibold">${p.name}</td>
+              <td class="py-4">${p.country}</td>
+              <td class="py-4 text-center">${p.age || "?"}</td>
+              <td class="py-4 text-center">${p.position || "?"}</td>
+              <td class="py-4 text-center font-black text-yellow-400">${p.goals}</td>
+            </tr>`;
+        });
+      }
+
+      document.getElementById('top-goalscorers-modal').classList.remove('hidden');
+    }
+
+    function closeTopGoalscorersModal() {
+      document.getElementById('top-goalscorers-modal').classList.add('hidden');
+    }
+
+    function showThirdPlaceBattleModal() {
+      let thirds = [];
+      Object.keys(groups).forEach(g => {
+        const standings = calculateStandings(g);
+        if (standings.length >= 3) {
+          const third = standings[2];
+          const code = getFlagCode(g, third.team);
+          thirds.push({
+            team: third.team,
+            group: g,
+            p: third.p,
+            w: third.w,
+            d: third.d,
+            l: third.l,
+            gf: third.gf,
+            ga: third.ga,
+            gd: third.gd,
+            pts: third.pts,
+            code: code
+          });
+        }
+      });
+
+      thirds.sort((a, b) => 
+        b.pts - a.pts || 
+        b.gd - a.gd || 
+        b.gf - a.gf || 
+        a.ga - b.ga
+      );
+
+      const top8 = thirds.slice(0, 8);
+
+      let html = '';
+      top8.forEach((r, i) => {
+        html += `<tr class="border-b border-zinc-700">
+          <td class="py-4 text-center font-bold text-lime-400">${i+1}</td>
+          <td class="py-4 font-semibold flex items-center gap-4">
+            <img src="https://flagcdn.com/w40/${r.code}.png" class="flag">
+            ${r.team}
+          </td>
+          <td class="py-4 text-center font-bold text-yellow-400">${r.group}</td>
+          <td class="text-center py-4 w-10">${r.p}</td>
+          <td class="text-center py-4 w-10">${r.w}</td>
+          <td class="text-center py-4 w-10">${r.d}</td>
+          <td class="text-center py-4 w-10">${r.l}</td>
+          <td class="text-center py-4 w-10">${r.gf}</td>
+          <td class="text-center py-4 w-10">${r.ga}</td>
+          <td class="text-center py-4 w-10">${r.gd}</td>
+          <td class="text-center py-4 w-10 font-bold text-lime-400">${r.pts}</td>
+        </tr>`;
+      });
+
+      document.getElementById('third-place-body').innerHTML = html || '<tr><td colspan="11" class="text-center py-12 text-yellow-400">No matches played yet</td></tr>';
+      document.getElementById('third-place-modal').classList.remove('hidden');
+    }
+
+    function closeThirdPlaceModal() {
+      document.getElementById('third-place-modal').classList.add('hidden');
+    }
+
     function resetAll() {
-      if (confirm('Reset all scores in Groups A, B, C, D, E, F, G, H, I, J, K & L to blank " "?')) {
-        Object.keys(scores).forEach(g => Object.keys(scores[g]).forEach(k => scores[g][k] = {home:" ", away:" "}));
+      if (confirm('Reset ALL scores, goalscorers and locked matches in Groups A-L to blank?')) {
+        Object.keys(scores).forEach(g => {
+          groups[g].matches.forEach(m => {
+            scores[g][m.id] = {home: " ", away: " ", homeScorers: [], awayScorers: [], locked: false};
+          });
+        });
+        playerStats = {};
+        localStorage.setItem('wc2026_scores', JSON.stringify(scores));
+        localStorage.setItem('playerStats', JSON.stringify(playerStats));
         renderLeftTables();
         renderRightMatches(currentGroup);
       }
@@ -812,6 +1370,10 @@
       populateTimezoneSelect();
       renderLeftTables();
       renderRightMatches('A');
+      setTimeout(() => {
+        renderLeftTables();
+        renderRightMatches(currentGroup);
+      }, 100);
     };
   </script>
 </body>

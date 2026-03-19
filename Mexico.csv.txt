@@ -1,7 +1,7 @@
 Number,Position,Name,Age,Caps,Goals,Club
 1,GK,Luis Malagón,29,19,0,América
-31,GK,Raúl Rangel,26,9,0,Guadalajara
-32,Carlos Acevedo,29,6,0,Santos Laguna
+30,GK,Raúl Rangel,26,9,0,Guadalajara
+31,GK,Carlos Acevedo,29,6,0,Santos Laguna
 2,DF,Jesús Gallardo,31,116,3,Toluca
 3,DF,Israel Reyes,25,29,2,América
 5,DF,Víctor Guzmán,24,6,0,Monterrey
